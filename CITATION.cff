@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you reference Genesis AI in your research, please cite the software."
+title: "Genesis AI"
+type: software
+authors:
+  - given-names: "Ali"
+    family-names: "Sultonov"
+license: MIT
+version: "0.1.0"
+repository-code: "https://github.com/Troxter222/Genesis-AI"

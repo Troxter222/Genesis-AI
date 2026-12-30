@@ -1,0 +1,14 @@
+[experiment]
+name = "genesis-pure-pilot"
+seed = 42
+random_init = true
+
+[corpus]
+directory = "dataset/approved"
+
+[model]
+vocab_size = 8192
+width = 256
+heads = 4
+layers = 8
+context = 512
