@@ -1,7 +1,7 @@
 import tomllib
 import unittest
 
-from genesis.__main__ import ROOT, validate
+from genesis.config import ROOT, validate
 
 
 class PilotTests(unittest.TestCase):
