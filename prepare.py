@@ -5,6 +5,7 @@ from pathlib import Path
 
 from genesis.config import ROOT, load_config
 from genesis.corpus import prepare
+from tools.corpus.verify import verify_snapshot
 
 
 def main():
@@ -13,9 +14,9 @@ def main():
     args = parser.parse_args()
     cfg = load_config()
     try:
-        tok = prepare(
-            ROOT / cfg["corpus"]["directory"], args.output, cfg["model"]["vocab_size"]
-        )
+        root = ROOT / cfg["corpus"]["directory"]
+        verify_snapshot(root)
+        tok = prepare(root, args.output, cfg["model"]["vocab_size"])
     except (ValueError, OSError) as exc:
         parser.error(str(exc))
     print(f"Saved {tok.vocab_size} tokens and both splits to {args.output}")

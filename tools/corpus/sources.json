@@ -1,0 +1,2046 @@
+[
+  {
+    "id": "13309",
+    "title": "A First Book in Algebra",
+    "authors": "Boyden, Wallace C. (Wallace Clarke), 1858-1937",
+    "gutenberg_release": "2004-08-27",
+    "url": "https://mirrors.xmission.com/gutenberg/1/3/3/0/13309/13309-t/13309-t.tex",
+    "sha256": "04574b933aa511e568d75f863b90b79f328b530e8e0726df96e10b649c446ea9",
+    "encoding": "utf-8-sig",
+    "domain": "math",
+    "split": "train",
+    "lines": [
+      [
+        97,
+        6791
+      ]
+    ]
+  },
+  {
+    "id": "13447",
+    "title": "Philosophy and Fun of Algebra",
+    "authors": "Boole, Mary Everest, 1832-1916",
+    "gutenberg_release": "2004-09-12",
+    "url": "https://mirrors.xmission.com/gutenberg/1/3/4/4/13447/13447-t/13447-t.tex",
+    "sha256": "df155f74d03df86dcc842420cf256feb2d210bcd9416208fc660038844a4dd66",
+    "encoding": "latin1",
+    "domain": "math",
+    "split": "train",
+    "lines": [
+      [
+        236,
+        1662
+      ]
+    ]
+  },
+  {
+    "id": "16713",
+    "title": "Amusements in Mathematics",
+    "authors": "Dudeney, Henry Ernest, 1857-1930",
+    "gutenberg_release": "2005-09-17",
+    "url": "https://mirrors.xmission.com/gutenberg/1/6/7/1/16713/16713-0.txt",
+    "sha256": "4591ce821d193bcb47db4a5fee64dba3a68100d797c164a00e64a19bee9e171a",
+    "encoding": "utf-8-sig",
+    "domain": "math",
+    "split": "train",
+    "lines": [
+      [
+        230,
+        20869
+      ]
+    ]
+  },
+  {
+    "id": "17001",
+    "title": "An Elementary Course in Synthetic Projective Geometry",
+    "authors": "Lehmer, Derrick Norman, 1867-1938",
+    "gutenberg_release": "2005-11-04",
+    "url": "https://mirrors.xmission.com/gutenberg/1/7/0/0/17001/17001-0.txt",
+    "sha256": "d37f898ceab505fe03633270aea79fc016ca70fa198536b28c1a91e9d706f594",
+    "encoding": "utf-8-sig",
+    "domain": "math",
+    "split": "train",
+    "lines": [
+      [
+        356,
+        4214
+      ]
+    ]
+  },
+  {
+    "id": "17384",
+    "title": "The Foundations of Geometry",
+    "authors": "Hilbert, David, 1862-1943; Townsend, E. J. (Edgar Jerome), 1864-1955 [Translator]",
+    "gutenberg_release": "2005-12-23",
+    "url": "https://mirrors.xmission.com/gutenberg/1/7/3/8/17384/17384-t/17384-t.tex",
+    "sha256": "5332dc0dc88db30a9a0b5edd07c0baea34e08598812f512bca5d380c4ab5eddd",
+    "encoding": "utf-8-sig",
+    "domain": "math",
+    "split": "train",
+    "lines": [
+      [
+        300,
+        5830
+      ]
+    ]
+  },
+  {
+    "id": "17920",
+    "title": "The number-system of algebra treated theoretically and historically (2nd edition)",
+    "authors": "Fine, Henry B. (Henry Burchard), 1858-1928",
+    "gutenberg_release": "2006-03-04",
+    "url": "https://mirrors.xmission.com/gutenberg/1/7/9/2/17920/17920-t/17920-t.tex",
+    "sha256": "8ac4b0f5dc8b468bf797da717e1df74209f71be6a651ce476281e5011fbbd9e7",
+    "encoding": "latin1",
+    "domain": "math",
+    "split": "train",
+    "lines": [
+      [
+        272,
+        6260
+      ]
+    ]
+  },
+  {
+    "id": "19770",
+    "title": "Spherical Trigonometry: For the Use of Colleges and Schools",
+    "authors": "Todhunter, I. (Isaac), 1820-1884",
+    "gutenberg_release": "2006-11-12",
+    "url": "https://mirrors.xmission.com/gutenberg/1/9/7/7/19770/19770-t/19770-t.tex",
+    "sha256": "e84c802f9a91fb8f2d6ebcba362104ac9ae900eaf0543fd7050a1d1cc2ab0585",
+    "encoding": "utf-8-sig",
+    "domain": "math",
+    "split": "train",
+    "lines": [
+      [
+        361,
+        7028
+      ]
+    ]
+  },
+  {
+    "id": "21076",
+    "title": "The First Six Books of the Elements of Euclid",
+    "authors": "Euclid; Casey, John, 1820-1891",
+    "gutenberg_release": "2007-04-14",
+    "url": "https://mirrors.xmission.com/gutenberg/2/1/0/7/21076/21076-t/21076-t.tex",
+    "sha256": "7cf5f99d98b81e395ccbd90f519ed653d27c5688878a5743b0293d78bc151647",
+    "encoding": "utf-8-sig",
+    "domain": "math",
+    "split": "train",
+    "lines": [
+      [
+        700,
+        15229
+      ]
+    ]
+  },
+  {
+    "id": "25387",
+    "title": "Mathematical Essays and Recreations",
+    "authors": "Schubert, Hermann, 1848-1911; McCormack, Thomas J. (Thomas Joseph), 1865-1932 [Translator]",
+    "gutenberg_release": "2008-05-09",
+    "url": "https://mirrors.xmission.com/gutenberg/2/5/3/8/25387/25387-t/25387-t.tex",
+    "sha256": "cef53667481bf946eeb51269d81c05efd533127e20a4c51f2058c8a1c492610d",
+    "encoding": "latin1",
+    "domain": "math",
+    "split": "train",
+    "lines": [
+      [
+        822,
+        7190
+      ]
+    ]
+  },
+  {
+    "id": "26839",
+    "title": "Mathematical Recreations and Essays",
+    "authors": "Ball, W. W. Rouse (Walter William Rouse), 1850-1925",
+    "gutenberg_release": "2008-10-08",
+    "url": "https://mirrors.xmission.com/gutenberg/2/6/8/3/26839/26839-t/26839-t.tex",
+    "sha256": "756c6b75186f4bafac57b169e7455bb832624b5adbc614d311895d6c291b7e1a",
+    "encoding": "utf-8-sig",
+    "domain": "math",
+    "split": "train",
+    "lines": [
+      [
+        1451,
+        18870
+      ]
+    ]
+  },
+  {
+    "id": "29785",
+    "title": "First Course in the Theory of Equations",
+    "authors": "Dickson, Leonard E. (Leonard Eugene), 1874-1954",
+    "gutenberg_release": "2009-08-24",
+    "url": "https://mirrors.xmission.com/gutenberg/2/9/7/8/29785/29785-t/29785-t.tex",
+    "sha256": "9f41486652b5a75139383db46d8b292783f3d888dc03396144d182dcbd3f21dc",
+    "encoding": "utf-8-sig",
+    "domain": "math",
+    "split": "train",
+    "lines": [
+      [
+        1126,
+        12866
+      ]
+    ]
+  },
+  {
+    "id": "29914",
+    "title": "Short Cuts in Figures to which is added many useful tables and formulas written so that he who runs may read",
+    "authors": "Collins, A. Frederick (Archie Frederick), 1869-1952",
+    "gutenberg_release": "2009-09-06",
+    "url": "https://mirrors.xmission.com/gutenberg/2/9/9/1/29914/29914-t/29914-t.tex",
+    "sha256": "c57926b3c7044fed605f5e25c9cb13c27b9c83f35830badeb4137235a2f056d2",
+    "encoding": "latin1",
+    "domain": "math",
+    "split": "train",
+    "lines": [
+      [
+        643,
+        5629
+      ]
+    ]
+  },
+  {
+    "id": "32973",
+    "title": "Elements of Plane Trigonometry For the use of the junior class of mathematics in the University of Glasgow",
+    "authors": "Blackburn, Hugh, 1823-1909",
+    "gutenberg_release": "2010-06-25",
+    "url": "https://mirrors.xmission.com/gutenberg/3/2/9/7/32973/32973-t/32973-t.tex",
+    "sha256": "0b7064da30ba5b1d39d768cd264caf5b9f77cd216a54bebde3221abe405aa1f7",
+    "encoding": "utf-8-sig",
+    "domain": "math",
+    "split": "train",
+    "lines": [
+      [
+        798,
+        2875
+      ]
+    ]
+  },
+  {
+    "id": "33063",
+    "title": "Plane Geometry",
+    "authors": "Wentworth, G. A. (George Albert), 1835-1906",
+    "gutenberg_release": "2010-07-03",
+    "url": "https://mirrors.xmission.com/gutenberg/3/3/0/6/33063/33063-t/33063-t.tex",
+    "sha256": "5de5a8a71029e0ad7bc44c9fd132493f54534c9deadd959f96cd68eece20314d",
+    "encoding": "latin1",
+    "domain": "math",
+    "split": "train",
+    "lines": [
+      [
+        776,
+        12561
+      ]
+    ]
+  },
+  {
+    "id": "33283",
+    "title": "Calculus Made Easy Being a very-simplest introduction to those beautiful methods which are generally called by the terrifying names of the Differential Calculus and the Integral Calculus",
+    "authors": "Thompson, Silvanus P. (Silvanus Phillips), 1851-1916",
+    "gutenberg_release": "2010-07-28",
+    "url": "https://mirrors.xmission.com/gutenberg/3/3/2/8/33283/33283-t/33283-t.tex",
+    "sha256": "fb6a9195621aeba3302d2359af4ff7cd74b285d9fb57c16431c21c0b85ed5776",
+    "encoding": "utf-8-sig",
+    "domain": "math",
+    "split": "train",
+    "lines": [
+      [
+        1118,
+        4272
+      ],
+      [
+        4936,
+        9904
+      ]
+    ]
+  },
+  {
+    "id": "36640",
+    "title": "Lectures on Elementary Mathematics",
+    "authors": "Lagrange, J. L. (Joseph Louis), 1736-1813; McCormack, Thomas J. (Thomas Joseph), 1865-1932 [Translator]",
+    "gutenberg_release": "2011-07-06",
+    "url": "https://mirrors.xmission.com/gutenberg/3/6/6/4/36640/36640-t/36640-t.tex",
+    "sha256": "b12fb05dce29874d90dd57dd235a109e4b8ba266e29e72857f800f1ea714eb78",
+    "encoding": "utf-8-sig",
+    "domain": "math",
+    "split": "train",
+    "lines": [
+      [
+        1141,
+        4786
+      ]
+    ]
+  },
+  {
+    "id": "36670",
+    "title": "The First Steps in Algebra",
+    "authors": "Wentworth, G. A. (George Albert), 1835-1906",
+    "gutenberg_release": "2011-07-09",
+    "url": "https://mirrors.xmission.com/gutenberg/3/6/6/7/36670/36670-t/36670-t.tex",
+    "sha256": "5ed33d5e4a1c5a85560f9e947cc567cd291ab1cac59b4dc51aabac916ffe1d85",
+    "encoding": "utf-8-sig",
+    "domain": "math",
+    "split": "train",
+    "lines": [
+      [
+        855,
+        9789
+      ]
+    ]
+  },
+  {
+    "id": "38769",
+    "title": "A Course of Pure Mathematics Third Edition",
+    "authors": "Hardy, G. H. (Godfrey Harold), 1877-1947",
+    "gutenberg_release": "2012-02-05",
+    "url": "https://mirrors.xmission.com/gutenberg/3/8/7/6/38769/38769-t/38769-t.tex",
+    "sha256": "4e891eb4e230801bcd7e8edca49a45b6256f04e23ba03d1705fd5e613c6b47ed",
+    "encoding": "utf-8-sig",
+    "domain": "math",
+    "split": "train",
+    "lines": [
+      [
+        1461,
+        26992
+      ]
+    ]
+  },
+  {
+    "id": "39041",
+    "title": "Elementary Illustrations of the Differential and Integral Calculus",
+    "authors": "De Morgan, Augustus, 1806-1871",
+    "gutenberg_release": "2012-03-03",
+    "url": "https://mirrors.xmission.com/gutenberg/3/9/0/4/39041/39041-t/39041-t.tex",
+    "sha256": "d5a316973a380667b8bfaaff8941091ff3c7cfe4cc4ab7fcd2228728e768d77a",
+    "encoding": "utf-8-sig",
+    "domain": "math",
+    "split": "train",
+    "lines": [
+      [
+        930,
+        6099
+      ]
+    ]
+  },
+  {
+    "id": "39088",
+    "title": "On the study and difficulties of mathematics",
+    "authors": "De Morgan, Augustus, 1806-1871",
+    "gutenberg_release": "2012-03-09",
+    "url": "https://mirrors.xmission.com/gutenberg/3/9/0/8/39088/39088-t/39088-t.tex",
+    "sha256": "436c639bb172900d12e328ecbe6affd9b06396d92921e19bf12070fe6f0a76b0",
+    "encoding": "utf-8-sig",
+    "domain": "math",
+    "split": "train",
+    "lines": [
+      [
+        849,
+        10960
+      ]
+    ]
+  },
+  {
+    "id": "40624",
+    "title": "A Scrap-Book of Elementary Mathematics: Notes, Recreations, Essays",
+    "authors": "White, William Frank, 1871-",
+    "gutenberg_release": "2012-08-30",
+    "url": "https://mirrors.xmission.com/gutenberg/4/0/6/2/40624/40624-t/40624-t.tex",
+    "sha256": "c30e51cd7ce63af1debe67a20dd58ec06ba3c9889252904d04bfcbe2ce23b497",
+    "encoding": "utf-8-sig",
+    "domain": "math",
+    "split": "train",
+    "lines": [
+      [
+        1107,
+        9340
+      ]
+    ]
+  },
+  {
+    "id": "41568",
+    "title": "An Introduction to Mathematics",
+    "authors": "Whitehead, Alfred North, 1861-1947",
+    "gutenberg_release": "2012-12-06",
+    "url": "https://mirrors.xmission.com/gutenberg/4/1/5/6/41568/41568-t/41568-t.tex",
+    "sha256": "ce48a31667a5c481ac3493562a1ece06d1b5f6791ddaa4dbfefd9c069d9a0116",
+    "encoding": "utf-8-sig",
+    "domain": "math",
+    "split": "train",
+    "lines": [
+      [
+        672,
+        8304
+      ]
+    ]
+  },
+  {
+    "id": "54300",
+    "title": "Marks' first lessons in geometry In two parts. Objectively presented, and designed for the use of primary classes in grammar schools, academies, etc.",
+    "authors": "Marks, Bernhard, 1832-1913",
+    "gutenberg_release": "2017-03-08",
+    "url": "https://mirrors.xmission.com/gutenberg/5/4/3/0/54300/54300-0.txt",
+    "sha256": "0561181d067c6b995750ecfbbcc5713e36a74f30f7de3df7c1b4725fd9b0898b",
+    "encoding": "utf-8-sig",
+    "domain": "math",
+    "split": "train",
+    "lines": [
+      [
+        265,
+        4661
+      ]
+    ]
+  },
+  {
+    "id": "68662",
+    "title": "Elements of arithmetic",
+    "authors": "De Morgan, Augustus, 1806-1871",
+    "gutenberg_release": "2022-08-01",
+    "url": "https://mirrors.xmission.com/gutenberg/6/8/6/6/68662/68662-0.txt",
+    "sha256": "1764c5569933fb2bfa48bdd071c6a1805eb8e085fda7709d34666711abec94d4",
+    "encoding": "utf-8-sig",
+    "domain": "math",
+    "split": "train",
+    "lines": [
+      [
+        138,
+        10613
+      ]
+    ]
+  },
+  {
+    "id": "9934",
+    "title": "A Primer of Quaternions",
+    "authors": "Hathaway, Arthur S. (Arthur Stafford), 1855-1934",
+    "gutenberg_release": "2006-02-01",
+    "url": "https://mirrors.xmission.com/gutenberg/9/9/3/9934/9934-t/9934-t.tex",
+    "sha256": "ce4fcfb8b660c511e258d3ecec8b9313be93009d681604a6ebccc07f6ea4a73f",
+    "encoding": "utf-8-sig",
+    "domain": "math",
+    "split": "train",
+    "lines": [
+      [
+        280,
+        3470
+      ]
+    ]
+  },
+  {
+    "id": "26373",
+    "title": "The Elements of non-Euclidean Geometry",
+    "authors": "Coolidge, Julian Lowell, 1873-1954",
+    "gutenberg_release": "2008-08-20",
+    "url": "https://mirrors.xmission.com/gutenberg/2/6/3/7/26373/26373-t/26373-t.tex",
+    "sha256": "b567c2d73f6d000e341ceb0c00b96c8fdc1e74e8ae9ad5a30dcfed87cadfb385",
+    "encoding": "latin1",
+    "domain": "math",
+    "split": "train",
+    "lines": [
+      [
+        620,
+        16035
+      ]
+    ]
+  },
+  {
+    "id": "21016",
+    "title": "Essays on the Theory of Numbers",
+    "authors": "Dedekind, Richard, 1831-1916; Beman, Wooster Woodruff, 1850-1922 [Translator]",
+    "gutenberg_release": "2007-04-08",
+    "url": "https://mirrors.xmission.com/gutenberg/2/1/0/1/21016/21016-t/21016-t.tex",
+    "sha256": "f837b8376cbbfca11690cea3bc0fac14fffecb88ae669e4f15158f096c915f44",
+    "encoding": "latin1",
+    "domain": "math",
+    "split": "train",
+    "lines": [
+      [
+        334,
+        4005
+      ]
+    ]
+  },
+  {
+    "id": "35550",
+    "title": "Archimedes",
+    "authors": "Heath, Thomas Little, Sir, 1861-1940",
+    "gutenberg_release": "2011-03-11",
+    "url": "https://mirrors.xmission.com/gutenberg/3/5/5/5/35550/35550.txt",
+    "sha256": "6c651652170e3a5c9ef1eb6cb73819e04a600ec6b6135d0855be1c701aa95790",
+    "encoding": "utf-8-sig",
+    "domain": "math",
+    "split": "train",
+    "lines": [
+      [
+        119,
+        1827
+      ]
+    ]
+  },
+  {
+    "id": "36154",
+    "title": "The Evanston Colloquium: Lectures on Mathematics Delivered From Aug. 28 to Sept. 9, 1893 Before Members of the Congress of Mathematics Held in Connection with the World's Fair in Chicago",
+    "authors": "Klein, Felix, 1849-1925; Ziwet, Alexander, 1853-1928 [Editor]",
+    "gutenberg_release": "2011-05-18",
+    "url": "https://mirrors.xmission.com/gutenberg/3/6/1/5/36154/36154-t/36154-t.tex",
+    "sha256": "5aa2fd6bce331eb9f53ffc543344352e49fd91f4e230d798ccc8878c12124083",
+    "encoding": "utf-8-sig",
+    "domain": "math",
+    "split": "train",
+    "lines": [
+      [
+        885,
+        4500
+      ]
+    ]
+  },
+  {
+    "id": "38536",
+    "title": "A Review of Algebra",
+    "authors": "Rivenburg, Romeyn Henry",
+    "gutenberg_release": "2012-01-09",
+    "url": "https://mirrors.xmission.com/gutenberg/3/8/5/3/38536/38536.txt",
+    "sha256": "5684150e416ab4e556780a5f255a4a04fd81608a8c7ee86a2e91612baa05e986",
+    "encoding": "utf-8-sig",
+    "domain": "math",
+    "split": "val",
+    "lines": [
+      [
+        187,
+        3560
+      ]
+    ]
+  },
+  {
+    "id": "29913",
+    "title": "Conic Sections: Treated Geometrically and, George Bell and Sons Educational Catalogue",
+    "authors": "Besant, W. H. (William Henry), 1828-1917",
+    "gutenberg_release": "2009-09-05",
+    "url": "https://mirrors.xmission.com/gutenberg/2/9/9/1/29913/29913-t/29913-t.tex",
+    "sha256": "97750e5506d7e07ecfa614d12a41987e12773cef4daee25a994588af5f40cb73",
+    "encoding": "latin1",
+    "domain": "math",
+    "split": "val",
+    "lines": [
+      [
+        924,
+        12855
+      ]
+    ]
+  },
+  {
+    "id": "10836",
+    "title": "The Algebra of Logic",
+    "authors": "Couturat, Louis, 1868-1914; Jourdain, Philip E. B. (Philip Edward Bertrand), 1879-1919 [Author of introduction, etc.]; Robinson, Lydia Gillingham, 1875- [Translator]",
+    "gutenberg_release": "2004-01-01",
+    "url": "https://mirrors.xmission.com/gutenberg/1/0/8/3/10836/10836-t/10836-t.tex",
+    "sha256": "3de58db3c0d6f19b62437583080207055d61d37f5013f3259ae625a5ec5e9636",
+    "encoding": "latin1",
+    "domain": "logic",
+    "split": "train",
+    "lines": [
+      [
+        465,
+        5030
+      ]
+    ]
+  },
+  {
+    "id": "4763",
+    "title": "The Game of Logic",
+    "authors": "Carroll, Lewis, 1832-1898",
+    "gutenberg_release": "2003-12-01",
+    "url": "https://mirrors.xmission.com/gutenberg/4/7/6/4763/4763.txt",
+    "sha256": "d7cbaf50b7e37be736295799b652782fdbe33c23a6681f1f20b70fbdf6749a2d",
+    "encoding": "utf-8-sig",
+    "domain": "logic",
+    "split": "train",
+    "lines": [
+      [
+        183,
+        3668
+      ]
+    ]
+  },
+  {
+    "id": "6560",
+    "title": "Deductive Logic",
+    "authors": "Stock, St. George William Joseph, 1850-",
+    "gutenberg_release": "2004-09-01",
+    "url": "https://mirrors.xmission.com/gutenberg/6/5/6/6560/6560-8.txt",
+    "sha256": "2d2570c7c248792e18e044ae44ea7944e01a070c1daf9ec96c675c6b18aad8dc",
+    "encoding": "latin1",
+    "domain": "logic",
+    "split": "train",
+    "lines": [
+      [
+        265,
+        10934
+      ]
+    ]
+  },
+  {
+    "id": "28696",
+    "title": "Symbolic Logic",
+    "authors": "Carroll, Lewis, 1832-1898",
+    "gutenberg_release": "2009-05-05",
+    "url": "https://mirrors.xmission.com/gutenberg/2/8/6/9/28696/28696.txt",
+    "sha256": "482a8d2f85036d220ba6672ea3404af54e6242cde69a7c2d871bf8b4af4a853a",
+    "encoding": "utf-8-sig",
+    "domain": "logic",
+    "split": "train",
+    "lines": [
+      [
+        1320,
+        13316
+      ]
+    ]
+  },
+  {
+    "id": "27942",
+    "title": "A System of Logic, Ratiocinative and Inductive",
+    "authors": "Mill, John Stuart, 1806-1873",
+    "gutenberg_release": "2009-01-31",
+    "url": "https://mirrors.xmission.com/gutenberg/2/7/9/4/27942/27942-0.txt",
+    "sha256": "6cc1ac9f3a8537d06409f09e39e9366ed088ad48591ecfe12fafe4bb01ff42e4",
+    "encoding": "utf-8-sig",
+    "domain": "logic",
+    "split": "train",
+    "lines": [
+      [
+        307,
+        34518
+      ]
+    ]
+  },
+  {
+    "id": "36801",
+    "title": "A Logic of Facts; Or, Every-day Reasoning",
+    "authors": "Holyoake, George Jacob, 1817-1906",
+    "gutenberg_release": "2011-07-20",
+    "url": "https://mirrors.xmission.com/gutenberg/3/6/8/0/36801/36801.txt",
+    "sha256": "f685998ced7af465ec73ced0c6c6c22386e83bf0b46116ab823523d24beadcec",
+    "encoding": "utf-8-sig",
+    "domain": "logic",
+    "split": "train",
+    "lines": [
+      [
+        284,
+        4130
+      ]
+    ]
+  },
+  {
+    "id": "36884",
+    "title": "The Mathematical Analysis of Logic Being an Essay Towards a Calculus of Deductive Reasoning",
+    "authors": "Boole, George, 1815-1864",
+    "gutenberg_release": "2011-07-28",
+    "url": "https://mirrors.xmission.com/gutenberg/3/6/8/8/36884/36884-t/36884-t.tex",
+    "sha256": "dc371fba028eb91000162ec3379ef5573efb886d19b1bc64a207b5caaf967a4e",
+    "encoding": "utf-8-sig",
+    "domain": "logic",
+    "split": "train",
+    "lines": [
+      [
+        602,
+        4510
+      ]
+    ]
+  },
+  {
+    "id": "5192",
+    "title": "On a Dynamical Top, for exhibiting the phenomena of the motion of a system of invariable form about a fixed point, with some suggestions as to the Earth's motion",
+    "authors": "Maxwell, James Clerk, 1831-1879",
+    "gutenberg_release": "2004-02-01",
+    "url": "https://mirrors.xmission.com/gutenberg/5/1/9/5192/5192-0.txt",
+    "sha256": "c9d97b3f252e94456e3841efa204831f91480c09e4a53df8a31b2b341b934b02",
+    "encoding": "utf-8-sig",
+    "domain": "physics",
+    "split": "train",
+    "lines": [
+      [
+        55,
+        706
+      ]
+    ]
+  },
+  {
+    "id": "1497",
+    "title": "The Republic",
+    "authors": "Plato, 428? BCE-348? BCE; Jowett, Benjamin, 1817-1893 [Translator]",
+    "gutenberg_release": "1998-10-01",
+    "url": "https://mirrors.xmission.com/gutenberg/1/4/9/1497/1497-0.txt",
+    "sha256": "380f97f4b66ea234834afbb68fa326929b463705dcc45a9f335a4683152085a0",
+    "encoding": "utf-8-sig",
+    "domain": "logic",
+    "split": "train",
+    "lines": [
+      [
+        8609,
+        24539
+      ]
+    ]
+  },
+  {
+    "id": "1656",
+    "title": "Apology",
+    "authors": "Plato, 428? BCE-348? BCE; Jowett, Benjamin, 1817-1893 [Translator]",
+    "gutenberg_release": "1999-02-01",
+    "url": "https://mirrors.xmission.com/gutenberg/1/6/5/1656/1656-0.txt",
+    "sha256": "ec6a696e78ee6369d36d3779fdd0159fac03b0f245dea87076517085c9874f92",
+    "encoding": "utf-8-sig",
+    "domain": "logic",
+    "split": "train",
+    "lines": [
+      [
+        483,
+        1452
+      ]
+    ]
+  },
+  {
+    "id": "1726",
+    "title": "Theaetetus",
+    "authors": "Plato, 428? BCE-348? BCE; Jowett, Benjamin, 1817-1893 [Translator]",
+    "gutenberg_release": "1999-04-01",
+    "url": "https://mirrors.xmission.com/gutenberg/1/7/2/1726/1726.txt",
+    "sha256": "09774a2f957d658d621e8a0e8960bc6a27ea19023559bd2bf4f034280db99b18",
+    "encoding": "utf-8-sig",
+    "domain": "logic",
+    "split": "train",
+    "lines": [
+      [
+        3114,
+        7154
+      ]
+    ]
+  },
+  {
+    "id": "4065",
+    "title": "Side-Lights on Astronomy and Kindred Fields of Popular Science",
+    "authors": "Newcomb, Simon, 1835-1909",
+    "gutenberg_release": "2003-05-01",
+    "url": "https://mirrors.xmission.com/gutenberg/4/0/6/4065/4065.txt",
+    "sha256": "521c3077a7cf51ba55d792b9e818a93a29a973cc194651502407ee1a5bc2cdf0",
+    "encoding": "utf-8-sig",
+    "domain": "physics",
+    "split": "train",
+    "lines": [
+      [
+        190,
+        9320
+      ]
+    ]
+  },
+  {
+    "id": "4710",
+    "title": "The Story of Electricity",
+    "authors": "Munro, John, 1849-1930",
+    "gutenberg_release": "2003-12-01",
+    "url": "https://mirrors.xmission.com/gutenberg/4/7/1/4710/4710-0.txt",
+    "sha256": "cdb5142cbca9bd6a13affe6aab3a3fd3b1b83f84b6758739f8186982d3c3444a",
+    "encoding": "utf-8-sig",
+    "domain": "physics",
+    "split": "train",
+    "lines": [
+      [
+        94,
+        5098
+      ]
+    ]
+  },
+  {
+    "id": "8172",
+    "title": "History of Astronomy",
+    "authors": "Forbes, George, 1849-1936",
+    "gutenberg_release": "2005-05-01",
+    "url": "https://mirrors.xmission.com/gutenberg/8/1/7/8172/8172-0.txt",
+    "sha256": "031f9be4e78e9c4aabd97570f0fbcd690563ed043e60fc15941b3a7c58c544c7",
+    "encoding": "utf-8-sig",
+    "domain": "physics",
+    "split": "train",
+    "lines": [
+      [
+        178,
+        4330
+      ]
+    ]
+  },
+  {
+    "id": "14000",
+    "title": "Six Lectures on Light Delivered In The United States In 1872-1873",
+    "authors": "Tyndall, John, 1820-1893",
+    "gutenberg_release": "2004-11-10",
+    "url": "https://mirrors.xmission.com/gutenberg/1/4/0/0/14000/14000-0.txt",
+    "sha256": "25f5ea6306978cb194ee17e507e18eadb81f65ae032f16d2274585eec0ee4b73",
+    "encoding": "utf-8-sig",
+    "domain": "physics",
+    "split": "train",
+    "lines": [
+      [
+        245,
+        6035
+      ]
+    ]
+  },
+  {
+    "id": "14725",
+    "title": "Treatise on light",
+    "authors": "Huygens, Christiaan, 1629-1695; Thompson, Silvanus P. (Silvanus Phillips), 1851-1916 [Translator]",
+    "gutenberg_release": "2005-01-18",
+    "url": "https://mirrors.xmission.com/gutenberg/1/4/7/2/14725/14725-0.txt",
+    "sha256": "1613d46e04904a3e03ee04f9bd3a869bf4e7c4d833059a00ff483256cf62e4d0",
+    "encoding": "utf-8-sig",
+    "domain": "physics",
+    "split": "train",
+    "lines": [
+      [
+        349,
+        3690
+      ]
+    ]
+  },
+  {
+    "id": "14986",
+    "title": "Experimental Researches in Electricity, Volume 1",
+    "authors": "Faraday, Michael, 1791-1867",
+    "gutenberg_release": "2005-02-09",
+    "url": "https://mirrors.xmission.com/gutenberg/1/4/9/8/14986/14986-0.txt",
+    "sha256": "1b7b8ec5c94d7b32916cfa7c8d7ddcd9818254c4ac9304436697b2c1c788eced",
+    "encoding": "utf-8-sig",
+    "domain": "physics",
+    "split": "train",
+    "lines": [
+      [
+        232,
+        21722
+      ]
+    ]
+  },
+  {
+    "id": "15207",
+    "title": "The New Physics and Its Evolution",
+    "authors": "Poincaré, Lucien, 1862-1920",
+    "gutenberg_release": "2005-02-28",
+    "url": "https://mirrors.xmission.com/gutenberg/1/5/2/0/15207/15207.txt",
+    "sha256": "eb5b03390c16bb4028d5844923d51135f7efce54ab8fd7dffe55884ea952686f",
+    "encoding": "utf-8-sig",
+    "domain": "physics",
+    "split": "train",
+    "lines": [
+      [
+        539,
+        8000
+      ]
+    ]
+  },
+  {
+    "id": "15620",
+    "title": "Recreations in Astronomy With Directions for Practical Experiments and Telescopic Work",
+    "authors": "Warren, Henry White, 1831-1912",
+    "gutenberg_release": "2005-04-14",
+    "url": "https://mirrors.xmission.com/gutenberg/1/5/6/2/15620/15620-0.txt",
+    "sha256": "e5bb95c553554e054fe21f5c6f5481f2314fcab1fa5da93a81fe0160a7b09e2c",
+    "encoding": "utf-8-sig",
+    "domain": "physics",
+    "split": "train",
+    "lines": [
+      [
+        350,
+        6818
+      ]
+    ]
+  },
+  {
+    "id": "25267",
+    "title": "Astronomy for Amateurs",
+    "authors": "Flammarion, Camille, 1842-1925; Welby, Frances A. (Frances Alice), 1862-1947 [Translator]",
+    "gutenberg_release": "2008-04-30",
+    "url": "https://mirrors.xmission.com/gutenberg/2/5/2/6/25267/25267.txt",
+    "sha256": "475c4ddae7a2066772a7b56b4febc4a16298afdc23980a60e8925e894bb0ea08",
+    "encoding": "utf-8-sig",
+    "domain": "physics",
+    "split": "train",
+    "lines": [
+      [
+        342,
+        7355
+      ]
+    ]
+  },
+  {
+    "id": "29782",
+    "title": "Space, Time and Gravitation: An Outline of the General Relativity Theory",
+    "authors": "Eddington, Arthur Stanley, Sir, 1882-1944",
+    "gutenberg_release": "2009-08-24",
+    "url": "https://mirrors.xmission.com/gutenberg/2/9/7/8/29782/29782-t/29782-t.tex",
+    "sha256": "a94bf608ae2ccccd95fca0eab06c7e9cd225ad48a86813007e3569327fff0843",
+    "encoding": "utf-8-sig",
+    "domain": "physics",
+    "split": "train",
+    "lines": [
+      [
+        1885,
+        10335
+      ]
+    ]
+  },
+  {
+    "id": "34221",
+    "title": "Electricity and Magnetism",
+    "authors": "Gray, Elisha, 1835-1901",
+    "gutenberg_release": "2010-11-06",
+    "url": "https://mirrors.xmission.com/gutenberg/3/4/2/2/34221/34221.txt",
+    "sha256": "50df8d62f79006cd612d490857d23f4c7af638967391614686f62575f6fc554f",
+    "encoding": "utf-8-sig",
+    "domain": "physics",
+    "split": "train",
+    "lines": [
+      [
+        135,
+        5089
+      ]
+    ]
+  },
+  {
+    "id": "34834",
+    "title": "A Text-Book of Astronomy",
+    "authors": "Comstock, George C. (George Cary), 1855-1934",
+    "gutenberg_release": "2011-01-03",
+    "url": "https://mirrors.xmission.com/gutenberg/3/4/8/3/34834/34834-0.txt",
+    "sha256": "eeb32c1a4038eef7907f7804066e3d03d7b9def802988ec34e5d5a6acafd509a",
+    "encoding": "utf-8-sig",
+    "domain": "physics",
+    "split": "train",
+    "lines": [
+      [
+        527,
+        10806
+      ]
+    ]
+  },
+  {
+    "id": "28570",
+    "title": "Astronomy of To-day: A Popular Introduction in Non-Technical Language",
+    "authors": "Dolmage, Cecil Goodrich Julius, -1908",
+    "gutenberg_release": "2009-04-21",
+    "url": "https://mirrors.xmission.com/gutenberg/2/8/5/7/28570/28570.txt",
+    "sha256": "eec9cf9b70b4014d0677a84e752aedb4183b5c89429b95a67a922e5f77598af3",
+    "encoding": "utf-8-sig",
+    "domain": "physics",
+    "split": "val",
+    "lines": [
+      [
+        418,
+        9276
+      ]
+    ]
+  },
+  {
+    "id": "32000",
+    "title": "An Introduction to Astronomy",
+    "authors": "Moulton, Forest Ray, 1872-1952",
+    "gutenberg_release": "2010-04-24",
+    "url": "https://mirrors.xmission.com/gutenberg/3/2/0/0/32000/32000-t/32000-t.tex",
+    "sha256": "b2e883c424cc31532c494e210b855070540541eacbc39ef6b0b08a0597f082df",
+    "encoding": "utf-8-sig",
+    "domain": "physics",
+    "split": "train",
+    "lines": [
+      [
+        1498,
+        24000
+      ]
+    ]
+  },
+  {
+    "id": "35261",
+    "title": "A New Astronomy",
+    "authors": "Todd, David P. (David Peck), 1855-1939",
+    "gutenberg_release": "2011-02-13",
+    "url": "https://mirrors.xmission.com/gutenberg/3/5/2/6/35261/35261-t/35261-t.tex",
+    "sha256": "47112f0f601c6fcdb6e994c0345a613aeb3b0604db94f07e5cecf781c4cd7e5a",
+    "encoding": "latin1",
+    "domain": "physics",
+    "split": "train",
+    "lines": [
+      [
+        549,
+        18840
+      ]
+    ]
+  },
+  {
+    "id": "36691",
+    "title": "Conversations on Natural Philosophy, in which the Elements of that Science are Familiarly Explained",
+    "authors": "Marcet, Mrs. (Jane Haldimand), 1769-1858; Jones, Thomas P.",
+    "gutenberg_release": "2011-07-10",
+    "url": "https://mirrors.xmission.com/gutenberg/3/6/6/9/36691/36691.txt",
+    "sha256": "7b4b882c16915ae95785908be96e80cf9dba25c1c1158f78464102ed720610ff",
+    "encoding": "utf-8-sig",
+    "domain": "physics",
+    "split": "train",
+    "lines": [
+      [
+        371,
+        11495
+      ]
+    ]
+  },
+  {
+    "id": "37275",
+    "title": "A Textbook of General Astronomy for Colleges and Scientific Schools",
+    "authors": "Young, Charles A. (Charles Augustus), 1834-1908",
+    "gutenberg_release": "2011-08-30",
+    "url": "https://mirrors.xmission.com/gutenberg/3/7/2/7/37275/37275-t/37275-t.tex",
+    "sha256": "e6fed842b620ddb46215e80e4a70cfd76c323f47c1fd0f326eecaac6c5d1cbe5",
+    "encoding": "latin1",
+    "domain": "physics",
+    "split": "train",
+    "lines": [
+      [
+        722,
+        23505
+      ]
+    ]
+  },
+  {
+    "id": "39017",
+    "title": "Eight Lectures on Theoretical Physics, Delivered at Columbia University in 1909",
+    "authors": "Planck, Max, 1858-1947; Wills, A. P., 1873-1937 [Translator]",
+    "gutenberg_release": "2012-02-29",
+    "url": "https://mirrors.xmission.com/gutenberg/3/9/0/1/39017/39017-t/39017-t.tex",
+    "sha256": "600741677d5af0a8df10762de7d397b6765142c22136e8d60e19672b52a2f982",
+    "encoding": "latin1",
+    "domain": "physics",
+    "split": "train",
+    "lines": [
+      [
+        456,
+        5490
+      ]
+    ]
+  },
+  {
+    "id": "39142",
+    "title": "Astronomy: The Science of the Heavenly Bodies",
+    "authors": "Todd, David P. (David Peck), 1855-1939",
+    "gutenberg_release": "2012-03-15",
+    "url": "https://mirrors.xmission.com/gutenberg/3/9/1/4/39142/39142.txt",
+    "sha256": "fb474a6e906c2f67af4976297db0d99a90e98599552f506e8f137359e4d9a068",
+    "encoding": "utf-8-sig",
+    "domain": "physics",
+    "split": "train",
+    "lines": [
+      [
+        329,
+        10450
+      ]
+    ]
+  },
+  {
+    "id": "40119",
+    "title": "Curiosities of Light and Sight",
+    "authors": "Bidwell, Shelford, 1848-1909",
+    "gutenberg_release": "2012-07-01",
+    "url": "https://mirrors.xmission.com/gutenberg/4/0/1/1/40119/40119-0.txt",
+    "sha256": "6fd17ea2e502c25da268d934e772a73a85185ade8aef70bc27e847a1fb40df24",
+    "encoding": "utf-8-sig",
+    "domain": "physics",
+    "split": "train",
+    "lines": [
+      [
+        194,
+        2780
+      ]
+    ]
+  },
+  {
+    "id": "40240",
+    "title": "Letters on Astronomy in which the Elements of the Science are Familiarly Explained in Connection with Biographical Sketches of the Most Eminent Astronomers",
+    "authors": "Olmsted, Denison, 1791-1859",
+    "gutenberg_release": "2012-07-15",
+    "url": "https://mirrors.xmission.com/gutenberg/4/0/2/4/40240/40240-0.txt",
+    "sha256": "890055e0626f6653c56eeeaeaa25ff78f7cabc324415a070ceef47ac89b279fe",
+    "encoding": "utf-8-sig",
+    "domain": "physics",
+    "split": "train",
+    "lines": [
+      [
+        270,
+        13277
+      ]
+    ]
+  },
+  {
+    "id": "34268",
+    "title": "Spinning Tops The \"Operatives' Lecture\" of the British Association Meeting at Leeds, 6th September, 1890",
+    "authors": "Perry, John, 1850-1920",
+    "gutenberg_release": "2010-11-09",
+    "url": "https://mirrors.xmission.com/gutenberg/3/4/2/6/34268/34268.txt",
+    "sha256": "5bbdb4d958e23f620b44e11be10788f4e6ff0442b123ed26ebfddef7fa57df71",
+    "encoding": "utf-8-sig",
+    "domain": "physics",
+    "split": "train",
+    "lines": [
+      [
+        188,
+        2494
+      ]
+    ]
+  },
+  {
+    "id": "3772",
+    "title": "The Student's Elements of Geology",
+    "authors": "Lyell, Charles, Sir, 1797-1875",
+    "gutenberg_release": "2003-02-01",
+    "url": "https://mirrors.xmission.com/gutenberg/3/7/7/3772/3772-0.txt",
+    "sha256": "bfe9c4aafd7b7e28f280970f5c263a49538c7aff12fddcc3eaaab06098dc2f97",
+    "encoding": "utf-8-sig",
+    "domain": "physics",
+    "split": "train",
+    "lines": [
+      [
+        635,
+        23263
+      ]
+    ]
+  },
+  {
+    "id": "4204",
+    "title": "The Elements of Geology",
+    "authors": "Norton, William Harmon, 1856-1944",
+    "gutenberg_release": "2003-07-01",
+    "url": "https://mirrors.xmission.com/gutenberg/4/2/0/4204/4204.txt",
+    "sha256": "28c881292e00a20a139509494a04b74e7476e3ce4caa9f8085201f05a41ed451",
+    "encoding": "utf-8-sig",
+    "domain": "physics",
+    "split": "train",
+    "lines": [
+      [
+        534,
+        12200
+      ]
+    ]
+  },
+  {
+    "id": "7886",
+    "title": "Steam, Steel and Electricity",
+    "authors": "Steele, James W.",
+    "gutenberg_release": "2005-04-01",
+    "url": "https://mirrors.xmission.com/gutenberg/7/8/8/7886/7886.txt",
+    "sha256": "29397496a995a78dd78deb1bfe46dfd1f6a964d3b8899d38ae1cfac9e500fa58",
+    "encoding": "utf-8-sig",
+    "domain": "physics",
+    "split": "train",
+    "lines": [
+      [
+        100,
+        5055
+      ]
+    ]
+  },
+  {
+    "id": "43791",
+    "title": "Natural Philosophy",
+    "authors": "Ostwald, Wilhelm, 1853-1932; Seltzer, Thomas, 1875?-1943 [Translator]",
+    "gutenberg_release": "2013-09-22",
+    "url": "https://mirrors.xmission.com/gutenberg/4/3/7/9/43791/43791-0.txt",
+    "sha256": "ab530f0d4e771d64a138a8bf24ae6caf0c03868ab745c927b7e62396d3c5873e",
+    "encoding": "utf-8-sig",
+    "domain": "physics",
+    "split": "val",
+    "lines": [
+      [
+        243,
+        4673
+      ]
+    ]
+  },
+  {
+    "id": "10251",
+    "title": "Town Geology",
+    "authors": "Kingsley, Charles, 1819-1875",
+    "gutenberg_release": "2003-11-01",
+    "url": "https://mirrors.xmission.com/gutenberg/1/0/2/5/10251/10251.txt",
+    "sha256": "b6e41dad3b72603fa4b169ac678c96388ef9b781ae50ace3c815b07ba5fe841c",
+    "encoding": "utf-8-sig",
+    "domain": "physics",
+    "split": "val",
+    "lines": [
+      [
+        180,
+        4210
+      ]
+    ]
+  },
+  {
+    "id": "11",
+    "title": "Alice's Adventures in Wonderland",
+    "authors": "Carroll, Lewis, 1832-1898",
+    "gutenberg_release": "2008-06-27",
+    "url": "https://mirrors.xmission.com/gutenberg/1/11/11-0.txt",
+    "sha256": "a3a27f8edbf7fcd9b8ba8435494440e24952deaa3e2f2d65192d4cb7ca403754",
+    "encoding": "utf-8-sig",
+    "domain": "prose",
+    "split": "train",
+    "lines": [
+      [
+        32,
+        3382
+      ]
+    ]
+  },
+  {
+    "id": "12",
+    "title": "Through the Looking-Glass",
+    "authors": "Carroll, Lewis, 1832-1898",
+    "gutenberg_release": "2008-06-25",
+    "url": "https://mirrors.xmission.com/gutenberg/1/12/12-0.txt",
+    "sha256": "4b4733954ef0679d22ee1b811ed6f5553a39bb53bd0da40cc8e6e7f95de15ea5",
+    "encoding": "utf-8-sig",
+    "domain": "prose",
+    "split": "train",
+    "lines": [
+      [
+        132,
+        4067
+      ]
+    ]
+  },
+  {
+    "id": "16",
+    "title": "Peter Pan",
+    "authors": "Barrie, J. M. (James Matthew), 1860-1937",
+    "gutenberg_release": "2008-06-25",
+    "url": "https://mirrors.xmission.com/gutenberg/1/16/16-0.txt",
+    "sha256": "b7b2a3fef03a02ed6e5e3c61d92f8199e50fe810d992335f0b59df60acaddba7",
+    "encoding": "utf-8-sig",
+    "domain": "prose",
+    "split": "train",
+    "lines": [
+      [
+        42,
+        6265
+      ]
+    ]
+  },
+  {
+    "id": "55",
+    "title": "The Wonderful Wizard of Oz",
+    "authors": "Baum, L. Frank (Lyman Frank), 1856-1919",
+    "gutenberg_release": "1993-02-01",
+    "url": "https://mirrors.xmission.com/gutenberg/5/55/55-0.txt",
+    "sha256": "28f216c60a662e8e4464f8ecdfafaa41842ff5c197664807884caa0cc2e21a54",
+    "encoding": "utf-8-sig",
+    "domain": "prose",
+    "split": "train",
+    "lines": [
+      [
+        78,
+        4755
+      ]
+    ]
+  },
+  {
+    "id": "98",
+    "title": "A Tale of Two Cities",
+    "authors": "Dickens, Charles, 1812-1870",
+    "gutenberg_release": "1994-01-01",
+    "url": "https://mirrors.xmission.com/gutenberg/9/98/98-0.txt",
+    "sha256": "e3dfeb67feb904ac0f73a35204a175c58248422c2be8556802cb8820d958d67c",
+    "encoding": "utf-8-sig",
+    "domain": "prose",
+    "split": "train",
+    "lines": [
+      [
+        87,
+        15903
+      ]
+    ]
+  },
+  {
+    "id": "113",
+    "title": "The Secret Garden",
+    "authors": "Burnett, Frances Hodgson, 1849-1924",
+    "gutenberg_release": "1994-03-01",
+    "url": "https://mirrors.xmission.com/gutenberg/1/1/113/113-0.txt",
+    "sha256": "d32430dd84c5040c634ddeff82c90712fefe86d8f68848a687334e6fb0608c6f",
+    "encoding": "utf-8-sig",
+    "domain": "prose",
+    "split": "train",
+    "lines": [
+      [
+        47,
+        9472
+      ]
+    ]
+  },
+  {
+    "id": "120",
+    "title": "Treasure Island",
+    "authors": "Stevenson, Robert Louis, 1850-1894; Rhead, Louis, 1857-1926 [Illustrator]",
+    "gutenberg_release": "2006-02-26",
+    "url": "https://mirrors.xmission.com/gutenberg/1/2/120/120-0.txt",
+    "sha256": "f65a6168abcaaa8d31d1aa31992edb8bb21e54210b7b755c44cfb5e5ee90a5c6",
+    "encoding": "utf-8-sig",
+    "domain": "prose",
+    "split": "train",
+    "lines": [
+      [
+        113,
+        7483
+      ]
+    ]
+  },
+  {
+    "id": "1342",
+    "title": "Pride and Prejudice",
+    "authors": "Austen, Jane, 1775-1817",
+    "gutenberg_release": "1998-06-01",
+    "url": "https://mirrors.xmission.com/gutenberg/1/3/4/1342/1342-0.txt",
+    "sha256": "81300b79e8a8d65ac530a97578417d06137e3bbc90622a10a65e5036183d2500",
+    "encoding": "utf-8-sig",
+    "domain": "prose",
+    "split": "train",
+    "lines": [
+      [
+        669,
+        14535
+      ]
+    ]
+  },
+  {
+    "id": "1400",
+    "title": "Great Expectations",
+    "authors": "Dickens, Charles, 1812-1870",
+    "gutenberg_release": "1998-07-01",
+    "url": "https://mirrors.xmission.com/gutenberg/1/4/0/1400/1400-0.txt",
+    "sha256": "48dd8f292e68ff2856675a60b48bcd80b1ebe6ed58ac3e6f91a2bb2400f1e345",
+    "encoding": "utf-8-sig",
+    "domain": "prose",
+    "split": "train",
+    "lines": [
+      [
+        82,
+        20400
+      ]
+    ]
+  },
+  {
+    "id": "164",
+    "title": "Twenty Thousand Leagues under the Sea",
+    "authors": "Verne, Jules, 1828-1905",
+    "gutenberg_release": "1994-09-01",
+    "url": "https://mirrors.xmission.com/gutenberg/1/6/164/164-0.txt",
+    "sha256": "841074c9e2df544892e27249652828ed90c951640634bd928646785b8a112b2a",
+    "encoding": "utf-8-sig",
+    "domain": "prose",
+    "split": "train",
+    "lines": [
+      [
+        91,
+        12428
+      ]
+    ]
+  },
+  {
+    "id": "215",
+    "title": "The call of the wild",
+    "authors": "London, Jack, 1876-1916",
+    "gutenberg_release": "2008-07-02",
+    "url": "https://mirrors.xmission.com/gutenberg/2/1/215/215-0.txt",
+    "sha256": "ec7d8f56565f2c8e0683cafc58cefd3cc937b1275ed2622db78990b2b8b28fd0",
+    "encoding": "utf-8-sig",
+    "domain": "prose",
+    "split": "train",
+    "lines": [
+      [
+        31,
+        3072
+      ]
+    ]
+  },
+  {
+    "id": "244",
+    "title": "A Study in Scarlet",
+    "authors": "Doyle, Arthur Conan, 1859-1930",
+    "gutenberg_release": "1995-04-01",
+    "url": "https://mirrors.xmission.com/gutenberg/2/4/244/244-0.txt",
+    "sha256": "5e36e579ff9a18a7517cccf1308385c7a355bf4764fc953adeb243dc19ec6858",
+    "encoding": "utf-8-sig",
+    "domain": "prose",
+    "split": "train",
+    "lines": [
+      [
+        52,
+        4743
+      ]
+    ]
+  },
+  {
+    "id": "289",
+    "title": "The Wind in the Willows",
+    "authors": "Grahame, Kenneth, 1859-1932",
+    "gutenberg_release": "1995-07-01",
+    "url": "https://mirrors.xmission.com/gutenberg/2/8/289/289-0.txt",
+    "sha256": "9d07138ca7a6dd98c0f93a74dde2418053a1e49b05bc4e0cba25901d99cb4dc5",
+    "encoding": "utf-8-sig",
+    "domain": "prose",
+    "split": "train",
+    "lines": [
+      [
+        40,
+        6155
+      ]
+    ]
+  },
+  {
+    "id": "103",
+    "title": "Around the World in Eighty Days",
+    "authors": "Verne, Jules, 1828-1905; Towle, George M. (George Makepeace), 1841-1893 [Translator]",
+    "gutenberg_release": "1994-01-01",
+    "url": "https://mirrors.xmission.com/gutenberg/1/0/103/103-0.txt",
+    "sha256": "a73965045f232079c03497d17262b7a8f6e1e4fcba94dd0fbadfd2b94c5f38a9",
+    "encoding": "utf-8-sig",
+    "domain": "prose",
+    "split": "train",
+    "lines": [
+      [
+        56,
+        7932
+      ]
+    ]
+  },
+  {
+    "id": "1661",
+    "title": "The Adventures of Sherlock Holmes",
+    "authors": "Doyle, Arthur Conan, 1859-1930",
+    "gutenberg_release": "1999-03-01",
+    "url": "https://mirrors.xmission.com/gutenberg/1/6/6/1661/1661-0.txt",
+    "sha256": "b9c105a5c0cf9fcb37c7d0211658851ed56074519c9455d15e20f04c0c5a3174",
+    "encoding": "utf-8-sig",
+    "domain": "prose",
+    "split": "train",
+    "lines": [
+      [
+        58,
+        11950
+      ]
+    ]
+  },
+  {
+    "id": "2852",
+    "title": "The Hound of the Baskervilles",
+    "authors": "Doyle, Arthur Conan, 1859-1930",
+    "gutenberg_release": "2001-10-01",
+    "url": "https://mirrors.xmission.com/gutenberg/2/8/5/2852/2852-0.txt",
+    "sha256": "e448a2114815f10c77b3d138b4437f9e62ea94330ca8eb154721b97879984240",
+    "encoding": "utf-8-sig",
+    "domain": "prose",
+    "split": "train",
+    "lines": [
+      [
+        58,
+        7352
+      ]
+    ]
+  },
+  {
+    "id": "201",
+    "title": "Flatland: A Romance of Many Dimensions",
+    "authors": "Abbott, Edwin Abbott, 1838-1926",
+    "gutenberg_release": "1995-01-01",
+    "url": "https://mirrors.xmission.com/gutenberg/2/0/201/201-0.txt",
+    "sha256": "be12040e498e7c32d2e8d61e312c6e2eab026d7746e3ee29e7492f6bd49bbcfc",
+    "encoding": "utf-8-sig",
+    "domain": "prose",
+    "split": "train",
+    "lines": [
+      [
+        219,
+        3866
+      ]
+    ]
+  },
+  {
+    "id": "45",
+    "title": "Anne of Green Gables",
+    "authors": "Montgomery, L. M. (Lucy Maud), 1874-1942",
+    "gutenberg_release": "2008-06-27",
+    "url": "https://mirrors.xmission.com/gutenberg/4/45/45-0.txt",
+    "sha256": "30312750954df9a0b73b8c97f34e11b0de3cd36cc370c233a4e27d5fcfa80857",
+    "encoding": "utf-8-sig",
+    "domain": "prose",
+    "split": "train",
+    "lines": [
+      [
+        56,
+        10783
+      ]
+    ]
+  },
+  {
+    "id": "46",
+    "title": "A Christmas Carol in Prose; Being a Ghost Story of Christmas",
+    "authors": "Dickens, Charles, 1812-1870; Leech, John, 1817-1864 [Illustrator]",
+    "gutenberg_release": "2004-08-11",
+    "url": "https://mirrors.xmission.com/gutenberg/4/46/46-0.txt",
+    "sha256": "38ac4a8048b0a7268ee3c19a0d2dedf6e3607a3578a445e9027d01b132c16b5a",
+    "encoding": "utf-8-sig",
+    "domain": "prose",
+    "split": "train",
+    "lines": [
+      [
+        77,
+        3870
+      ]
+    ]
+  },
+  {
+    "id": "2097",
+    "title": "The Sign of the Four",
+    "authors": "Doyle, Arthur Conan, 1859-1930",
+    "gutenberg_release": "2000-03-01",
+    "url": "https://mirrors.xmission.com/gutenberg/2/0/9/2097/2097-0.txt",
+    "sha256": "89b4113e6503583a82cf38966e2125fc2a45d61b0670cdf77dca3c7809bc362f",
+    "encoding": "utf-8-sig",
+    "domain": "prose",
+    "split": "train",
+    "lines": [
+      [
+        32,
+        4555
+      ]
+    ]
+  },
+  {
+    "id": "29042",
+    "title": "A Tangled Tale",
+    "authors": "Carroll, Lewis, 1832-1898; Frost, A. B. (Arthur Burdett), 1851-1928 [Illustrator]",
+    "gutenberg_release": "2009-06-05",
+    "url": "https://mirrors.xmission.com/gutenberg/2/9/0/4/29042/29042.txt",
+    "sha256": "b6563cc1bc3efb7d859fe456269af2eae7be57dbe22ece6063e734c1d0d8578a",
+    "encoding": "latin1",
+    "domain": "math",
+    "split": "train",
+    "lines": [
+      [
+        170,
+        3654
+      ]
+    ]
+  },
+  {
+    "id": "31344",
+    "title": "Mathematical Geography",
+    "authors": "Johnson, Willis E. (Willis Ernest), 1869-1951",
+    "gutenberg_release": "2010-02-21",
+    "url": "https://mirrors.xmission.com/gutenberg/3/1/3/4/31344/31344-t/31344-t.tex",
+    "sha256": "79dc5da5eeb7cc1bf1d965afbb1f28056a78c76e1f80b5c8af4661cac1abc4d8",
+    "encoding": "latin1",
+    "domain": "math",
+    "split": "train",
+    "lines": [
+      [
+        737,
+        12599
+      ]
+    ]
+  },
+  {
+    "id": "57355",
+    "title": "The Foundations of Mathematics: A Contribution to the Philosophy of Geometry",
+    "authors": "Carus, Paul, 1852-1919",
+    "gutenberg_release": "2018-06-18",
+    "url": "https://mirrors.xmission.com/gutenberg/5/7/3/5/57355/57355-t/57355-t.tex",
+    "sha256": "44f0d96ee3295819b1d59c7b61414b21a866df183438043b3383ec839f83ba68",
+    "encoding": "utf-8-sig",
+    "domain": "math",
+    "split": "train",
+    "lines": [
+      [
+        661,
+        5400
+      ]
+    ]
+  },
+  {
+    "id": "79951",
+    "title": "First lessons in Geometry",
+    "authors": "Hill, Thomas, 1818-1891",
+    "gutenberg_release": "2026-11-08",
+    "url": "https://mirrors.xmission.com/gutenberg/7/9/9/5/79951/79951-0.txt",
+    "sha256": "90297a94c246fba6a79bf2d791491791880fdbf82518f2c6694ce3ab0dc42437",
+    "encoding": "utf-8-sig",
+    "domain": "math",
+    "split": "train",
+    "lines": [
+      [
+        127,
+        3441
+      ]
+    ]
+  },
+  {
+    "id": "31061",
+    "title": "A History of Mathematics",
+    "authors": "Cajori, Florian, 1859-1930",
+    "gutenberg_release": "2010-01-24",
+    "url": "https://mirrors.xmission.com/gutenberg/3/1/0/6/31061/31061-t/31061-t.tex",
+    "sha256": "63c4c8a3f6b7c467ad349e4d2af9481516a2ac6edc2d2daf38c37bd0a2ec3d7e",
+    "encoding": "utf-8-sig",
+    "domain": "math",
+    "split": "train",
+    "lines": [
+      [
+        1568,
+        9300
+      ]
+    ]
+  },
+  {
+    "id": "31246",
+    "title": "A Short Account of the History of Mathematics",
+    "authors": "Ball, W. W. Rouse (Walter William Rouse), 1850-1925",
+    "gutenberg_release": "2010-02-10",
+    "url": "https://mirrors.xmission.com/gutenberg/3/1/2/4/31246/31246-t/31246-t.tex",
+    "sha256": "d35692dfc8d0130764f7fd1f9de2b487c5684ceec54162ebaaa330aa97ed77a9",
+    "encoding": "latin1",
+    "domain": "math",
+    "split": "train",
+    "lines": [
+      [
+        1444,
+        10800
+      ]
+    ]
+  },
+  {
+    "id": "16449",
+    "title": "The Number Concept: Its Origin and Development",
+    "authors": "Conant, Levi L. (Levi Leonard), 1857-1916",
+    "gutenberg_release": "2005-08-05",
+    "url": "https://mirrors.xmission.com/gutenberg/1/6/4/4/16449/16449.txt",
+    "sha256": "451807590070d3ce81f377a2436a109fc0523391dddc25a9f832fff5e9b5e3be",
+    "encoding": "utf-8-sig",
+    "domain": "math",
+    "split": "train",
+    "lines": [
+      [
+        232,
+        7032
+      ]
+    ]
+  },
+  {
+    "id": "22599",
+    "title": "The Hindu-Arabic Numerals",
+    "authors": "Smith, David Eugene, 1860-1944; Karpinski, Louis Charles, 1878-1956",
+    "gutenberg_release": "2007-09-14",
+    "url": "https://mirrors.xmission.com/gutenberg/2/2/5/9/22599/22599.txt",
+    "sha256": "d02b2b83f7bb1503cebcf577ff12bdba07449268cc1a009ed04072a76036306c",
+    "encoding": "latin1",
+    "domain": "math",
+    "split": "train",
+    "lines": [
+      [
+        260,
+        3162
+      ]
+    ]
+  },
+  {
+    "id": "9942",
+    "title": "Lectures on Ten British Mathematicians of the Nineteenth Century",
+    "authors": "Macfarlane, Alexander, 1851-1913",
+    "gutenberg_release": "2006-02-01",
+    "url": "https://mirrors.xmission.com/gutenberg/9/9/4/9942/9942-t/9942-t.tex",
+    "sha256": "b7f1a75c481177cf5e34b11f21b10e6a7cd6680e088f53879d7ee8067351581a",
+    "encoding": "utf-8-sig",
+    "domain": "math",
+    "split": "val",
+    "lines": [
+      [
+        403,
+        5500
+      ]
+    ]
+  },
+  {
+    "id": "67017",
+    "title": "First notions of logic (preparatory to the study of geometry)",
+    "authors": "De Morgan, Augustus, 1806-1871",
+    "gutenberg_release": "2021-12-26",
+    "url": "https://mirrors.xmission.com/gutenberg/6/7/0/1/67017/67017-0.txt",
+    "sha256": "91e8c9511656b44e9f4ae2bae317f9e8cc963e55139343e46510dbe92a10bfdf",
+    "encoding": "utf-8-sig",
+    "domain": "logic",
+    "split": "train",
+    "lines": [
+      [
+        80,
+        1250
+      ]
+    ]
+  },
+  {
+    "id": "54897",
+    "title": "Preliminary Discourse on the Study of Natural Philosophy",
+    "authors": "Herschel, John F. W. (John Frederick William), 1792-1871",
+    "gutenberg_release": "2017-06-12",
+    "url": "https://mirrors.xmission.com/gutenberg/5/4/8/9/54897/54897-0.txt",
+    "sha256": "7efd8a535543af2e71cc8994a623d3e3af12d6d73bed9982280f7944b4390a3c",
+    "encoding": "utf-8-sig",
+    "domain": "logic",
+    "split": "train",
+    "lines": [
+      [
+        208,
+        9010
+      ]
+    ]
+  },
+  {
+    "id": "31796",
+    "title": "Logic, Inductive and Deductive",
+    "authors": "Minto, William, 1845-1893",
+    "gutenberg_release": "2010-03-27",
+    "url": "https://mirrors.xmission.com/gutenberg/3/1/7/9/31796/31796.txt",
+    "sha256": "f144e23e14bd34c2c37732b458033e700d530e0fdf8452c915e9c70659c79fb8",
+    "encoding": "utf-8-sig",
+    "domain": "logic",
+    "split": "val",
+    "lines": [
+      [
+        450,
+        10930
+      ]
+    ]
+  },
+  {
+    "id": "5726",
+    "title": "The Fairy-Land of Science",
+    "authors": "Buckley, Arabella B. (Arabella Burton), 1840-1929",
+    "gutenberg_release": "2004-05-01",
+    "url": "https://mirrors.xmission.com/gutenberg/5/7/2/5726/5726.txt",
+    "sha256": "0e6cbf1fca8e6a0d75a4cacc9884ebbfda69ae4b337105a6e8da2440df080931",
+    "encoding": "utf-8-sig",
+    "domain": "physics",
+    "split": "train",
+    "lines": [
+      [
+        76,
+        5961
+      ]
+    ]
+  },
+  {
+    "id": "31428",
+    "title": "Matter, Ether, and Motion: The Factors and Relations of Physical Science Rev. ed., enl.",
+    "authors": "Dolbear, A. E. (Amos Emerson), 1837-1910",
+    "gutenberg_release": "2010-02-27",
+    "url": "https://mirrors.xmission.com/gutenberg/3/1/4/2/31428/31428-t/31428-t.tex",
+    "sha256": "9d708beebb3a0cb5d41ec870355eba359c71d696ce68c89a0626b6285784ec11",
+    "encoding": "utf-8-sig",
+    "domain": "physics",
+    "split": "train",
+    "lines": [
+      [
+        982,
+        12900
+      ]
+    ]
+  },
+  {
+    "id": "32598",
+    "title": "Earth and Sky Every Child Should Know Easy studies of the earth and the stars for any time and place",
+    "authors": "Rogers, Julia Ellen, 1866-",
+    "gutenberg_release": "2010-05-30",
+    "url": "https://mirrors.xmission.com/gutenberg/3/2/5/9/32598/32598.txt",
+    "sha256": "fded08f9eabc6a0a00ebf523bf37d21fb89505095f7fbf50a6949b2f518f331b",
+    "encoding": "utf-8-sig",
+    "domain": "physics",
+    "split": "train",
+    "lines": [
+      [
+        292,
+        5899
+      ]
+    ]
+  },
+  {
+    "id": "47499",
+    "title": "Philosophy in Sport Made Science in Earnest Being an Attempt to Illustrate the First Principles of Natural Philosophy by the Aid of Popular Toys and Sports",
+    "authors": "Paris, John Ayrton, 1785-1856",
+    "gutenberg_release": "2014-11-30",
+    "url": "https://mirrors.xmission.com/gutenberg/4/7/4/9/47499/47499-0.txt",
+    "sha256": "fbd400bc1d10d5600df3d837a3390706473e6aeb0c42ae972955a68abdfc9151",
+    "encoding": "utf-8-sig",
+    "domain": "physics",
+    "split": "train",
+    "lines": [
+      [
+        425,
+        14433
+      ]
+    ]
+  },
+  {
+    "id": "50880",
+    "title": "Treatise on Thermodynamics",
+    "authors": "Planck, Max, 1858-1947; Ogg, Alexander [Translator]",
+    "gutenberg_release": "2016-01-09",
+    "url": "https://mirrors.xmission.com/gutenberg/5/0/8/8/50880/50880-t/50880-t.tex",
+    "sha256": "4f79b464f82555ddebb02aea86097e372cd530ff67c8ca7ca6ea4f8776a0ad3f",
+    "encoding": "utf-8-sig",
+    "domain": "physics",
+    "split": "train",
+    "lines": [
+      [
+        973,
+        12620
+      ]
+    ]
+  },
+  {
+    "id": "50992",
+    "title": "Elementary Principles of Statistical Mechanics Developed with Especial Reference to the Rational Foundation of Thermodynamics",
+    "authors": "Gibbs, J. Willard (Josiah Willard), 1839-1903",
+    "gutenberg_release": "2016-01-22",
+    "url": "https://mirrors.xmission.com/gutenberg/5/0/9/9/50992/50992-t/50992-t.tex",
+    "sha256": "fb7b303d1d0ab8f6b4f4bfc4953cb31b2af513adda9c4e87e14c904363e0d648",
+    "encoding": "utf-8-sig",
+    "domain": "physics",
+    "split": "train",
+    "lines": [
+      [
+        1055,
+        10032
+      ]
+    ]
+  },
+  {
+    "id": "52921",
+    "title": "Science for the School and Family, Part I. Natural Philosophy",
+    "authors": "Hooker, Worthington, 1806-1867",
+    "gutenberg_release": "2016-08-28",
+    "url": "https://mirrors.xmission.com/gutenberg/5/2/9/2/52921/52921-0.txt",
+    "sha256": "65f6873580e5f9c2aec41976813d9e764b6b11903c8ebc035c139cd7a8728c20",
+    "encoding": "utf-8-sig",
+    "domain": "physics",
+    "split": "train",
+    "lines": [
+      [
+        373,
+        9770
+      ]
+    ]
+  },
+  {
+    "id": "53778",
+    "title": "First Lessons in Natural Philosophy for Beginners",
+    "authors": "Martindale, Joseph C. (Joseph Comly), 1833-1872",
+    "gutenberg_release": "2016-12-20",
+    "url": "https://mirrors.xmission.com/gutenberg/5/3/7/7/53778/53778-0.txt",
+    "sha256": "44809dc57fe176ef41e7215f653dfd5ef1149f8f5d5ff2df23bdb99aab811294",
+    "encoding": "utf-8-sig",
+    "domain": "physics",
+    "split": "train",
+    "lines": [
+      [
+        159,
+        9090
+      ]
+    ]
+  },
+  {
+    "id": "65359",
+    "title": "James Clerk Maxwell and Modern Physics",
+    "authors": "Glazebrook, Richard, 1854-1935",
+    "gutenberg_release": "2021-05-16",
+    "url": "https://mirrors.xmission.com/gutenberg/6/5/3/5/65359/65359-0.txt",
+    "sha256": "d5fcd6fce44102b2e468f8ae0d6f282033bcd1d6f17cb5434f1d4e58fd4fa600",
+    "encoding": "utf-8-sig",
+    "domain": "physics",
+    "split": "train",
+    "lines": [
+      [
+        204,
+        6420
+      ]
+    ]
+  },
+  {
+    "id": "768",
+    "title": "Wuthering Heights",
+    "authors": "Brontë, Emily, 1818-1848",
+    "gutenberg_release": "1996-12-01",
+    "url": "https://mirrors.xmission.com/gutenberg/7/6/768/768-0.txt",
+    "sha256": "90aeac022568e77f012b8cd2c9f1049d1c12326d427979d62a37256e70459888",
+    "encoding": "utf-8-sig",
+    "domain": "prose",
+    "split": "val",
+    "lines": [
+      [
+        13,
+        12348
+      ]
+    ]
+  },
+  {
+    "id": "514",
+    "title": "Little Women",
+    "authors": "Alcott, Louisa May, 1832-1888",
+    "gutenberg_release": "1996-05-01",
+    "url": "https://mirrors.xmission.com/gutenberg/5/1/514/514-0.txt",
+    "sha256": "6daae3ff6d2a2be91db1371ddf7f20708e8ccce8f96659658445b7d78c9a9c8a",
+    "encoding": "utf-8-sig",
+    "domain": "prose",
+    "split": "val",
+    "lines": [
+      [
+        71,
+        20809
+      ]
+    ]
+  },
+  {
+    "id": "910",
+    "title": "White Fang",
+    "authors": "London, Jack, 1876-1916",
+    "gutenberg_release": "1997-05-01",
+    "url": "https://mirrors.xmission.com/gutenberg/9/1/910/910-0.txt",
+    "sha256": "3919be719f1485502f3d4122f8a1384825fed4c67109ef0055ac7554680c4894",
+    "encoding": "utf-8-sig",
+    "domain": "prose",
+    "split": "train",
+    "lines": [
+      [
+        60,
+        7489
+      ]
+    ]
+  },
+  {
+    "id": "105",
+    "title": "Persuasion",
+    "authors": "Austen, Jane, 1775-1817",
+    "gutenberg_release": "1994-02-01",
+    "url": "https://mirrors.xmission.com/gutenberg/1/0/105/105-0.txt",
+    "sha256": "b7b9f1ec42eeaaa1b0039bcd3f0e7d051eb03ba19444381ea547afaa38af9adb",
+    "encoding": "utf-8-sig",
+    "domain": "prose",
+    "split": "train",
+    "lines": [
+      [
+        44,
+        8358
+      ]
+    ]
+  },
+  {
+    "id": "18217",
+    "title": "Chambers's Elementary Science Readers Book I",
+    "authors": "Various",
+    "gutenberg_release": "2006-04-20",
+    "url": "https://mirrors.xmission.com/gutenberg/1/8/2/1/18217/18217.txt",
+    "sha256": "465e0be91b62ed0ab93e6713f62dfaa4b414d53d3b7f81867133264a453389d1",
+    "encoding": "utf-8-sig",
+    "domain": "prose",
+    "split": "train",
+    "lines": [
+      [
+        192,
+        4501
+      ]
+    ]
+  },
+  {
+    "id": "14880",
+    "title": "McGuffey's Fourth Eclectic Reader",
+    "authors": "McGuffey, William Holmes, 1800-1873",
+    "gutenberg_release": "2005-02-02",
+    "url": "https://mirrors.xmission.com/gutenberg/1/4/8/8/14880/14880.txt",
+    "sha256": "a2e85f67723c57b4ba405521109e659972773b4118dd064c4a39984acbae7fd7",
+    "encoding": "utf-8-sig",
+    "domain": "prose",
+    "split": "train",
+    "lines": [
+      [
+        990,
+        8130
+      ]
+    ]
+  },
+  {
+    "id": "14766",
+    "title": "McGuffey's Third Eclectic Reader",
+    "authors": "McGuffey, William Holmes, 1800-1873",
+    "gutenberg_release": "2005-01-23",
+    "url": "https://mirrors.xmission.com/gutenberg/1/4/7/6/14766/14766-0.txt",
+    "sha256": "dc4707a42999bea05f76bf613e078c4d83cafee33eb20c055027f830dccc7eb4",
+    "encoding": "utf-8-sig",
+    "domain": "prose",
+    "split": "train",
+    "lines": [
+      [
+        822,
+        4260
+      ]
+    ]
+  },
+  {
+    "id": "1260",
+    "title": "Jane Eyre: An Autobiography",
+    "authors": "Brontë, Charlotte, 1816-1855; Townsend, F. H. (Frederick Henry), 1868-1920 [Illustrator]",
+    "gutenberg_release": "1998-03-01",
+    "url": "https://mirrors.xmission.com/gutenberg/1/2/6/1260/1260-0.txt",
+    "sha256": "693618b2da336410626b96d793af9988215d39a8e5f192e3e7800c5f927d6c43",
+    "encoding": "utf-8-sig",
+    "domain": "prose",
+    "split": "train",
+    "lines": [
+      [
+        146,
+        21003
+      ]
+    ]
+  },
+  {
+    "id": "161",
+    "title": "Sense and Sensibility",
+    "authors": "Austen, Jane, 1775-1817",
+    "gutenberg_release": "1994-09-01",
+    "url": "https://mirrors.xmission.com/gutenberg/1/6/161/161-0.txt",
+    "sha256": "89e6cad82ad01d8c220d0e22ccb9c3cd8e03b9f334b86dc693310c9796280a5e",
+    "encoding": "utf-8-sig",
+    "domain": "prose",
+    "split": "train",
+    "lines": [
+      [
+        75,
+        12678
+      ]
+    ]
+  },
+  {
+    "id": "158",
+    "title": "Emma",
+    "authors": "Austen, Jane, 1775-1817",
+    "gutenberg_release": "1994-08-01",
+    "url": "https://mirrors.xmission.com/gutenberg/1/5/158/158-0.txt",
+    "sha256": "f2719c1869d7d124783ff422fa93d6d16b2994506269410f64f81304586b2253",
+    "encoding": "utf-8-sig",
+    "domain": "prose",
+    "split": "train",
+    "lines": [
+      [
+        82,
+        16492
+      ]
+    ]
+  }
+]

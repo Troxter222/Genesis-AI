@@ -1,0 +1,979 @@
+{
+  "source_lock": "e076889280bc7bfbf9b789e22131d20d0f614411a6ffe08374daaff0827a68b2",
+  "files": [
+    {
+      "file": "train/math-13309.txt",
+      "source": "13309",
+      "sha256": "00848f3d7207e1a6ea536418d2141161582580996c9360659e0c7d4baf42f9b6",
+      "paragraphs": 448,
+      "bytes": 57474,
+      "words": 11239
+    },
+    {
+      "file": "train/math-13447.txt",
+      "source": "13447",
+      "sha256": "859dab4e8b6e3cf7cf752d5abfd55715676ed60d2535b5a97c01a449f876f9a3",
+      "paragraphs": 168,
+      "bytes": 68674,
+      "words": 12635
+    },
+    {
+      "file": "train/math-16713.txt",
+      "source": "16713",
+      "sha256": "8fae4ffa4ea1301f1430ee8d3ad256305ba94edff5025ff1dd36e68d626b2659",
+      "paragraphs": 1277,
+      "bytes": 521764,
+      "words": 97099
+    },
+    {
+      "file": "train/math-17001.txt",
+      "source": "17001",
+      "sha256": "28a5db37d30924efb7fe69829cd0a08f890789458b3c5e99832904a20abdc12d",
+      "paragraphs": 140,
+      "bytes": 24491,
+      "words": 4607
+    },
+    {
+      "file": "train/math-17384.txt",
+      "source": "17384",
+      "sha256": "c675ad4b53d77ecec893d05a5d4e380312fc916505c390f13a131026e12e57f7",
+      "paragraphs": 175,
+      "bytes": 65173,
+      "words": 11096
+    },
+    {
+      "file": "train/math-17920.txt",
+      "source": "17920",
+      "sha256": "cea3306fd8b12a31cd9b5820873e53a9b404502faf4619fd845942534942986a",
+      "paragraphs": 338,
+      "bytes": 97161,
+      "words": 15950
+    },
+    {
+      "file": "train/math-19770.txt",
+      "source": "19770",
+      "sha256": "7b0357144091e5605b8799d88a3e5c30a2a6d374e6e9b02c963e2f4c99389c29",
+      "paragraphs": 204,
+      "bytes": 52603,
+      "words": 9511
+    },
+    {
+      "file": "train/math-21076.txt",
+      "source": "21076",
+      "sha256": "7d9935298155e05c1ed74740472caf829725ec95b00c384496fd2e8044dabc3d",
+      "paragraphs": 997,
+      "bytes": 158153,
+      "words": 28432
+    },
+    {
+      "file": "train/math-25387.txt",
+      "source": "25387",
+      "sha256": "52aab708c9000d4e87d64a4354a92d1cc682174887854ea6b374aa72e435fde7",
+      "paragraphs": 29,
+      "bytes": 13595,
+      "words": 2267
+    },
+    {
+      "file": "train/math-26839.txt",
+      "source": "26839",
+      "sha256": "227a1d6f04e0bbed02bfb0d2fb4354d853496fc2996c1287c48d4c8b93225656",
+      "paragraphs": 241,
+      "bytes": 97388,
+      "words": 17581
+    },
+    {
+      "file": "train/math-29785.txt",
+      "source": "29785",
+      "sha256": "9144d8d21d043f0e4d953aa0774ab2c664059d1aa88127c3d83d8adca1ba5372",
+      "paragraphs": 104,
+      "bytes": 18749,
+      "words": 3459
+    },
+    {
+      "file": "train/math-29914.txt",
+      "source": "29914",
+      "sha256": "0e858ae038729dbee67646f228c5106882e29d05700aab4d11ce4ef5f2b6bee5",
+      "paragraphs": 144,
+      "bytes": 30954,
+      "words": 5734
+    },
+    {
+      "file": "train/math-32973.txt",
+      "source": "32973",
+      "sha256": "3c472a5983b28409974814d134425451dfed04a056663e22a9e1c4e598414217",
+      "paragraphs": 90,
+      "bytes": 20352,
+      "words": 3536
+    },
+    {
+      "file": "train/math-33063.txt",
+      "source": "33063",
+      "sha256": "65d4b4b6e238c51b8023c07d9c4453eed2f6dc28095a2f1a53d740a6f8eccc0b",
+      "paragraphs": 353,
+      "bytes": 38930,
+      "words": 6868
+    },
+    {
+      "file": "train/math-33283.txt",
+      "source": "33283",
+      "sha256": "9b676df853d109a00c1bf2161a729f8876b7c7082d6b2947a417e4c73c9b6695",
+      "paragraphs": 218,
+      "bytes": 52987,
+      "words": 9428
+    },
+    {
+      "file": "train/math-36640.txt",
+      "source": "36640",
+      "sha256": "5fa5dfd62af480eb5cdaed58ffef9700194b9a19c6456eca2e10bb46317dc563",
+      "paragraphs": 33,
+      "bytes": 11881,
+      "words": 2102
+    },
+    {
+      "file": "train/math-36670.txt",
+      "source": "36670",
+      "sha256": "089c0d152926583e7b2aef7cf64b6b4f19c6997c3ce66ffd1f3ee5b8f0fa062b",
+      "paragraphs": 305,
+      "bytes": 40625,
+      "words": 7906
+    },
+    {
+      "file": "train/math-38769.txt",
+      "source": "38769",
+      "sha256": "a99c73cf15257e8c7028bcbcba0e485f19d8bf6c45fc803d825c8461e8ef3da9",
+      "paragraphs": 325,
+      "bytes": 87925,
+      "words": 15983
+    },
+    {
+      "file": "train/math-39041.txt",
+      "source": "39041",
+      "sha256": "589032b3de998cb970923d5dd3ef93297587bdc727d4f7ba80b30933c591018b",
+      "paragraphs": 57,
+      "bytes": 42224,
+      "words": 7556
+    },
+    {
+      "file": "train/math-39088.txt",
+      "source": "39088",
+      "sha256": "f32861c77feb2ffa71b8ae06efd41ac72ed6b6685d10df64000b0d08bd3b2f06",
+      "paragraphs": 156,
+      "bytes": 89314,
+      "words": 15978
+    },
+    {
+      "file": "train/math-40624.txt",
+      "source": "40624",
+      "sha256": "c021dd9bcc4e80360b9400802ad28b82a0b9caa3263ba7faea0bcf2270fbf02b",
+      "paragraphs": 219,
+      "bytes": 58241,
+      "words": 9959
+    },
+    {
+      "file": "train/math-41568.txt",
+      "source": "41568",
+      "sha256": "0bf24ccf902a793d34485fe77094920446dccf12461a62e2db7ab2664f0325fe",
+      "paragraphs": 128,
+      "bytes": 93237,
+      "words": 16204
+    },
+    {
+      "file": "train/math-54300.txt",
+      "source": "54300",
+      "sha256": "4c15079419d98245f43412cbd23a200326e2ba0922aecaa33b4c0d0b094cb4b4",
+      "paragraphs": 952,
+      "bytes": 73306,
+      "words": 14643
+    },
+    {
+      "file": "train/math-68662.txt",
+      "source": "68662",
+      "sha256": "c3be383af57ee0c36124d5b58bfdfc8283534b0be9a7c748810fc764fdadd8c2",
+      "paragraphs": 429,
+      "bytes": 164565,
+      "words": 31345
+    },
+    {
+      "file": "train/math-9934.txt",
+      "source": "9934",
+      "sha256": "6c387680dcc69b78cd4c0f5d78b40192f9997311485aa15a46364b59badf5fec",
+      "paragraphs": 239,
+      "bytes": 47905,
+      "words": 7931
+    },
+    {
+      "file": "train/math-26373.txt",
+      "source": "26373",
+      "sha256": "7661e119e30f4e114e0c80dd0506c2d7b8d5dcf0c8ea0e1d9925c3ed9848cefb",
+      "paragraphs": 306,
+      "bytes": 99185,
+      "words": 16834
+    },
+    {
+      "file": "train/math-21016.txt",
+      "source": "21016",
+      "sha256": "a1861d16f0089f6d17bf8f096ba82f1840622ab5fccd3b92cf3e4b38098881f6",
+      "paragraphs": 78,
+      "bytes": 27406,
+      "words": 4701
+    },
+    {
+      "file": "train/math-35550.txt",
+      "source": "35550",
+      "sha256": "9dd9872ceb92aaebd390696cb8df6779207ac06c833636789926be0d0354f21e",
+      "paragraphs": 78,
+      "bytes": 56903,
+      "words": 10001
+    },
+    {
+      "file": "train/math-36154.txt",
+      "source": "36154",
+      "sha256": "d9d07d4540af681348b5e56206e3f70c903e3abe4681e53c924ceb83c2ce9af7",
+      "paragraphs": 102,
+      "bytes": 61896,
+      "words": 10139
+    },
+    {
+      "file": "train/logic-10836.txt",
+      "source": "10836",
+      "sha256": "d64848655d4743df8607d621e7b02018028ec86e995e1756b9fb853e2e58e094",
+      "paragraphs": 120,
+      "bytes": 30023,
+      "words": 5289
+    },
+    {
+      "file": "train/logic-4763.txt",
+      "source": "4763",
+      "sha256": "fdef6231d61b7d36575fbe71b35ee4e7c3b1c510bebcdd2b64fd29038332eb03",
+      "paragraphs": 395,
+      "bytes": 56188,
+      "words": 10156
+    },
+    {
+      "file": "train/logic-6560.txt",
+      "source": "6560",
+      "sha256": "fcfccf84fad7f73d843aaa8231347308d62459322d1241f682e34e20bfaeef5a",
+      "paragraphs": 1379,
+      "bytes": 296876,
+      "words": 52792
+    },
+    {
+      "file": "train/logic-28696.txt",
+      "source": "28696",
+      "sha256": "75daf5f32b5f0295b50a184ac36ae9f9e6fc7997fdee6dafd77ce8792b4df6b6",
+      "paragraphs": 1041,
+      "bytes": 117991,
+      "words": 21355
+    },
+    {
+      "file": "train/logic-27942.txt",
+      "source": "27942",
+      "sha256": "b4ac80e5563155932b291fbd296b92b8cff56b399d8189c90c467aa098358b55",
+      "paragraphs": 1341,
+      "bytes": 1486682,
+      "words": 251680
+    },
+    {
+      "file": "train/logic-36801.txt",
+      "source": "36801",
+      "sha256": "be7fcb7e9ee4bc00fbe2fc11ffc494eae634c8aa01172a86a1848da4c94e6fa9",
+      "paragraphs": 241,
+      "bytes": 110331,
+      "words": 18466
+    },
+    {
+      "file": "train/logic-36884.txt",
+      "source": "36884",
+      "sha256": "baf986d04bf358986f9f013846186a04e9309fc45381e9cd8ca3dadc51851631",
+      "paragraphs": 151,
+      "bytes": 43063,
+      "words": 7278
+    },
+    {
+      "file": "train/physics-5192.txt",
+      "source": "5192",
+      "sha256": "6830e5838d2ab2dc3eb059e951c0ad575a9c75e8fe665e0c22ab1bc9307c3729",
+      "paragraphs": 46,
+      "bytes": 17661,
+      "words": 3193
+    },
+    {
+      "file": "train/logic-1497.txt",
+      "source": "1497",
+      "sha256": "949b00a48d48c3f2c86ed3004ebb0ae5efbe3fcda3bae72a13ce3dacb66bb77c",
+      "paragraphs": 2677,
+      "bytes": 566475,
+      "words": 104509
+    },
+    {
+      "file": "train/logic-1656.txt",
+      "source": "1656",
+      "sha256": "47fa0fdb2d53934bcdef1483a5bac67c1a2e4a820b812c9db6f88003d20a9ff4",
+      "paragraphs": 57,
+      "bytes": 53892,
+      "words": 10334
+    },
+    {
+      "file": "train/logic-1726.txt",
+      "source": "1726",
+      "sha256": "38bf73cda8f6becfad953af826c272afa1057c2393720fd564a7b81909921b09",
+      "paragraphs": 672,
+      "bytes": 153473,
+      "words": 27780
+    },
+    {
+      "file": "train/physics-4065.txt",
+      "source": "4065",
+      "sha256": "664d0dab1ec56dac2c7077edc91f6f23bc2c0e222f3445d3acae7596d3d1baf4",
+      "paragraphs": 433,
+      "bytes": 414264,
+      "words": 72829
+    },
+    {
+      "file": "train/physics-4710.txt",
+      "source": "4710",
+      "sha256": "9ef33e8a54a0eca8de457ac874673dcfd6a48a8b80a8c7440c1d3c44e8608c10",
+      "paragraphs": 127,
+      "bytes": 74986,
+      "words": 13019
+    },
+    {
+      "file": "train/physics-8172.txt",
+      "source": "8172",
+      "sha256": "0de2c879f2f13930d4ffd4c9bd019288b7f96bee99839a0802f7d0f788f1ec86",
+      "paragraphs": 279,
+      "bytes": 150926,
+      "words": 25456
+    },
+    {
+      "file": "train/physics-14000.txt",
+      "source": "14000",
+      "sha256": "39984dbf65ec3664d600aad7f0f3e6f52ff7ff21cbe69a116b4e5e22aee475aa",
+      "paragraphs": 278,
+      "bytes": 215888,
+      "words": 36868
+    },
+    {
+      "file": "train/physics-14725.txt",
+      "source": "14725",
+      "sha256": "5ab6da39ffab0e906e4c5d58f68ddc9d0c82bdd80a990792a1fc4d692b5d46df",
+      "paragraphs": 136,
+      "bytes": 107800,
+      "words": 20031
+    },
+    {
+      "file": "train/physics-14986.txt",
+      "source": "14986",
+      "sha256": "bb3ee62a470340b868b78d4184a649e91e64f568905b882a95c421af97f06e1a",
+      "paragraphs": 1452,
+      "bytes": 900627,
+      "words": 151707
+    },
+    {
+      "file": "train/physics-15207.txt",
+      "source": "15207",
+      "sha256": "d6fc93f17ad91f8e49103edfe7b0ea54da0782345916bf836f8f0e974d0d88f6",
+      "paragraphs": 512,
+      "bytes": 331909,
+      "words": 54810
+    },
+    {
+      "file": "train/physics-15620.txt",
+      "source": "15620",
+      "sha256": "c41cb3212a3ebbdf7cc97557f65fea9fd1f8427e3b851402f5060d51f51f557a",
+      "paragraphs": 201,
+      "bytes": 84420,
+      "words": 14810
+    },
+    {
+      "file": "train/physics-25267.txt",
+      "source": "25267",
+      "sha256": "a2ea63ed5074885816fbff00afacbbf1a0c340d7d164a838df32446009d9b59c",
+      "paragraphs": 703,
+      "bytes": 294982,
+      "words": 50877
+    },
+    {
+      "file": "train/physics-29782.txt",
+      "source": "29782",
+      "sha256": "d9834fc23539065638cc05157460d3824be72875aeb5a5b9f1547a6afab4f651",
+      "paragraphs": 301,
+      "bytes": 209665,
+      "words": 35382
+    },
+    {
+      "file": "train/physics-34221.txt",
+      "source": "34221",
+      "sha256": "81c6a8a4c90cb723bd40846966a5d6d683d3869f849c0cf244ac636af7080157",
+      "paragraphs": 259,
+      "bytes": 195593,
+      "words": 34466
+    },
+    {
+      "file": "train/physics-34834.txt",
+      "source": "34834",
+      "sha256": "665b4fa0214856003dd50a66ad9a910918152dc48386ed00241d0510b9de9415",
+      "paragraphs": 402,
+      "bytes": 250200,
+      "words": 44209
+    },
+    {
+      "file": "train/physics-32000.txt",
+      "source": "32000",
+      "sha256": "9012af8ffb0a1448c2f54a32bfa89aa8b95213f2bc8b3b2ec4c8be8acc0be3cf",
+      "paragraphs": 562,
+      "bytes": 273474,
+      "words": 47832
+    },
+    {
+      "file": "train/physics-35261.txt",
+      "source": "35261",
+      "sha256": "2bd0a83228e559c57b111074073cbbbe3f74ef47d91f90c6da903e647ea10cb8",
+      "paragraphs": 165,
+      "bytes": 119087,
+      "words": 20114
+    },
+    {
+      "file": "train/physics-36691.txt",
+      "source": "36691",
+      "sha256": "dec254767eb3a0eed60aff53ea2492b4d702498607cc3540ba406f9e526e858a",
+      "paragraphs": 2010,
+      "bytes": 416997,
+      "words": 75612
+    },
+    {
+      "file": "train/physics-37275.txt",
+      "source": "37275",
+      "sha256": "f005f2125afc364391097c1ac50dc78ac5905c259e61777d5ea2f5d9ae215429",
+      "paragraphs": 421,
+      "bytes": 150867,
+      "words": 25934
+    },
+    {
+      "file": "train/physics-39017.txt",
+      "source": "39017",
+      "sha256": "6552f67898e1874f41dd5a149bf605177e50136fde004ec4e37e1a91873bc5ea",
+      "paragraphs": 57,
+      "bytes": 55246,
+      "words": 9078
+    },
+    {
+      "file": "train/physics-39142.txt",
+      "source": "39142",
+      "sha256": "ec7e940ee7a9fb53b85aa2d25ff44f91f6d1ad293ed958f45526a159d5a73864",
+      "paragraphs": 767,
+      "bytes": 480659,
+      "words": 80431
+    },
+    {
+      "file": "train/physics-40119.txt",
+      "source": "40119",
+      "sha256": "0a1e08581aabc9f39edd9b0e533e2c18f739bb828e9e01bd229306665cc0036b",
+      "paragraphs": 149,
+      "bytes": 80581,
+      "words": 13889
+    },
+    {
+      "file": "train/physics-40240.txt",
+      "source": "40240",
+      "sha256": "51e36194a1210e790d689100f070c40c5af3053e1888755895a3b6344279f344",
+      "paragraphs": 591,
+      "bytes": 533013,
+      "words": 92236
+    },
+    {
+      "file": "train/physics-34268.txt",
+      "source": "34268",
+      "sha256": "b27e5904f1f386188f441a8ac068a6c0e5325a6a47dc2b3d260ff7635b598585",
+      "paragraphs": 58,
+      "bytes": 20866,
+      "words": 3719
+    },
+    {
+      "file": "train/physics-3772.txt",
+      "source": "3772",
+      "sha256": "6bc72f5adff1a51138800b2f81ae6db80d318e0a36a766e214fe99c350bdba07",
+      "paragraphs": 807,
+      "bytes": 629419,
+      "words": 103993
+    },
+    {
+      "file": "train/physics-4204.txt",
+      "source": "4204",
+      "sha256": "364b7a389496f917ae3ffceae9ee9e66b436a593019384ce91eb06a078346d17",
+      "paragraphs": 879,
+      "bytes": 429188,
+      "words": 73499
+    },
+    {
+      "file": "train/physics-7886.txt",
+      "source": "7886",
+      "sha256": "c3c3dee2d8c1e6f5c905ecf723a82ec51582c8fbcfed3377ad7c9cdd78c8225b",
+      "paragraphs": 213,
+      "bytes": 173257,
+      "words": 30191
+    },
+    {
+      "file": "train/prose-11.txt",
+      "source": "11",
+      "sha256": "23261724182f03fff3a46cde6cded299eef22c04d10bc63e476ca5893ab96c5b",
+      "paragraphs": 642,
+      "bytes": 124358,
+      "words": 22029
+    },
+    {
+      "file": "train/prose-12.txt",
+      "source": "12",
+      "sha256": "24b29b20423705ca998e9f97a5051e678a218bdbbfbd440071172db08b36a83e",
+      "paragraphs": 834,
+      "bytes": 155722,
+      "words": 27168
+    },
+    {
+      "file": "train/prose-16.txt",
+      "source": "16",
+      "sha256": "6e7663f0c2d9e01ad8fd0b3282a866421c13f26900c840ca7f93484f17fbe3ad",
+      "paragraphs": 1295,
+      "bytes": 239633,
+      "words": 43464
+    },
+    {
+      "file": "train/prose-55.txt",
+      "source": "55",
+      "sha256": "39091b9d55a6e51148aeee8e937ec82552df0dd47fa7a462ffc6ed458fc9ced4",
+      "paragraphs": 993,
+      "bytes": 197309,
+      "words": 36948
+    },
+    {
+      "file": "train/prose-98.txt",
+      "source": "98",
+      "sha256": "82e7bfff15b8934c163236609b6c5620bbab781ad07c563b558aa67d6d986e9d",
+      "paragraphs": 2624,
+      "bytes": 708993,
+      "words": 125458
+    },
+    {
+      "file": "train/prose-113.txt",
+      "source": "113",
+      "sha256": "44f9adc2674fb4e78af4287ff9578215680a901d0c2b8f272e78776a56151fe8",
+      "paragraphs": 1859,
+      "bytes": 412145,
+      "words": 74800
+    },
+    {
+      "file": "train/prose-120.txt",
+      "source": "120",
+      "sha256": "8e5c5a966533aebeeee28c142a03dd4a2ca7310d3762c869fc9a9b2e6ec06512",
+      "paragraphs": 1264,
+      "bytes": 351729,
+      "words": 64962
+    },
+    {
+      "file": "train/prose-1342.txt",
+      "source": "1342",
+      "sha256": "8f72ae646720389ec45bca8c3edd2e3d1241fd320363616e6ad257f409ed898e",
+      "paragraphs": 1798,
+      "bytes": 598270,
+      "words": 105131
+    },
+    {
+      "file": "train/prose-1400.txt",
+      "source": "1400",
+      "sha256": "8448a7feb81ccfbd1ef19619473594c770ef6a1dc06ba88ac73a4b6f786c6634",
+      "paragraphs": 3237,
+      "bytes": 972770,
+      "words": 177028
+    },
+    {
+      "file": "train/prose-164.txt",
+      "source": "164",
+      "sha256": "7943bd844aa2a7310e61f8d5e96d760235e6cb59550dca9cdfec219b10a5e177",
+      "paragraphs": 1790,
+      "bytes": 510203,
+      "words": 88578
+    },
+    {
+      "file": "train/prose-215.txt",
+      "source": "215",
+      "sha256": "082595d5991c8ae884ee7a374583a0f247845f59056d77d9e28154dd82584573",
+      "paragraphs": 318,
+      "bytes": 169643,
+      "words": 30525
+    },
+    {
+      "file": "train/prose-244.txt",
+      "source": "244",
+      "sha256": "d6f5ef3d2966acdc0ff462994ffbd291995c4b9b50b82b3d8634b6aa0422c561",
+      "paragraphs": 638,
+      "bytes": 216768,
+      "words": 38661
+    },
+    {
+      "file": "train/prose-289.txt",
+      "source": "289",
+      "sha256": "8a03a64a37d76cd5a5cce438f12878af6ec7c412a15edf89e248c1b8a2ddb4a4",
+      "paragraphs": 856,
+      "bytes": 317334,
+      "words": 55996
+    },
+    {
+      "file": "train/prose-103.txt",
+      "source": "103",
+      "sha256": "8afb36b0ea3f1a2af41a87cf104ddae9f7ae7a2ecb9038aa5818b5eef5e35e39",
+      "paragraphs": 1238,
+      "bytes": 323867,
+      "words": 54887
+    },
+    {
+      "file": "train/prose-1661.txt",
+      "source": "1661",
+      "sha256": "bfc1446c69d6dfc842fafef482c895414b93ea0954b801c207a63898df2d1b3d",
+      "paragraphs": 1894,
+      "bytes": 525469,
+      "words": 96073
+    },
+    {
+      "file": "train/prose-2852.txt",
+      "source": "2852",
+      "sha256": "9934881f6f55ece37246ac10c015ab1456b58bcd10f2a23af314ba122d4d7e64",
+      "paragraphs": 1090,
+      "bytes": 294048,
+      "words": 54060
+    },
+    {
+      "file": "train/prose-201.txt",
+      "source": "201",
+      "sha256": "c5699d5e447a09d062e46668cde58129c00cc40b47560dc7a7be78e07b36777b",
+      "paragraphs": 292,
+      "bytes": 144484,
+      "words": 25094
+    },
+    {
+      "file": "train/prose-45.txt",
+      "source": "45",
+      "sha256": "bf700ae956b295c5b021525829683a3b47089ea94336a0a8a3f5ba60ac282603",
+      "paragraphs": 1580,
+      "bytes": 512111,
+      "words": 91444
+    },
+    {
+      "file": "train/prose-46.txt",
+      "source": "46",
+      "sha256": "8319bbec3cf9a1a3eaef9596ccca7bcc279fac2c7372b66dbbf3959189e78b26",
+      "paragraphs": 607,
+      "bytes": 151326,
+      "words": 27313
+    },
+    {
+      "file": "train/prose-2097.txt",
+      "source": "2097",
+      "sha256": "abf0f3a6bc2461ce281d0eb25d53be0fa56bd9be50d6aad50cb5b932b016567e",
+      "paragraphs": 636,
+      "bytes": 198034,
+      "words": 36133
+    },
+    {
+      "file": "train/math-29042.txt",
+      "source": "29042",
+      "sha256": "8b2a8618a4d96f2da5b13e9a48cbd0d97b3b4f8286af207080afb6ba7ab94966",
+      "paragraphs": 351,
+      "bytes": 107257,
+      "words": 19247
+    },
+    {
+      "file": "train/math-31344.txt",
+      "source": "31344",
+      "sha256": "a547e39300c75c80aa335eabc824b6ec014484b93b630d296f735cb8951655f2",
+      "paragraphs": 228,
+      "bytes": 85287,
+      "words": 14953
+    },
+    {
+      "file": "train/math-57355.txt",
+      "source": "57355",
+      "sha256": "8b3945d8ce1db55288a0c0a8b65e2e4a7e1f5d4baf3a047e971fa522ffaffab0",
+      "paragraphs": 152,
+      "bytes": 63946,
+      "words": 10737
+    },
+    {
+      "file": "train/math-79951.txt",
+      "source": "79951",
+      "sha256": "0038840b127707c67e00899447314f69a76534fe8b8e2267620dff197cd5992c",
+      "paragraphs": 333,
+      "bytes": 119663,
+      "words": 23551
+    },
+    {
+      "file": "train/math-31061.txt",
+      "source": "31061",
+      "sha256": "0af6188c0f8906ae66152f7776fc623b16c14ee108cf4d1e188c33d60ca85944",
+      "paragraphs": 78,
+      "bytes": 56370,
+      "words": 9332
+    },
+    {
+      "file": "train/math-31246.txt",
+      "source": "31246",
+      "sha256": "5283a6828be7d03571d01154688e3ab25d96927c864b4e4f097efc1da4781117",
+      "paragraphs": 136,
+      "bytes": 81054,
+      "words": 13751
+    },
+    {
+      "file": "train/math-16449.txt",
+      "source": "16449",
+      "sha256": "d59b3e24bed486597dbc51e4f4c5a97f8fc276cbcf343e75fd3c6ae70c0f0e9f",
+      "paragraphs": 135,
+      "bytes": 58082,
+      "words": 10320
+    },
+    {
+      "file": "train/math-22599.txt",
+      "source": "22599",
+      "sha256": "f1c4d798b6f69b1979f5479da907f8b533a948382c81b65e81f883c3274b3dbd",
+      "paragraphs": 39,
+      "bytes": 18192,
+      "words": 3139
+    },
+    {
+      "file": "train/logic-67017.txt",
+      "source": "67017",
+      "sha256": "5cb9df73d737d684c80896774c968a36022a537a13dc957bc9179914f7108d7e",
+      "paragraphs": 65,
+      "bytes": 26974,
+      "words": 4830
+    },
+    {
+      "file": "train/logic-54897.txt",
+      "source": "54897",
+      "sha256": "4a554557d80d88c7068e6c75b4ec4ea08f7b2c174f12a9047d8c376fa6f58759",
+      "paragraphs": 284,
+      "bytes": 335973,
+      "words": 56380
+    },
+    {
+      "file": "train/physics-5726.txt",
+      "source": "5726",
+      "sha256": "7ce99b087ad31509d8c67a30b77509f1607f7423c75d406781a61ee02374eaa2",
+      "paragraphs": 389,
+      "bytes": 245635,
+      "words": 46811
+    },
+    {
+      "file": "train/physics-31428.txt",
+      "source": "31428",
+      "sha256": "bd9c76ec099d233e3a03ed70683e70a61828b3a351d5d0a4cfd68fe49ba262a3",
+      "paragraphs": 235,
+      "bytes": 186791,
+      "words": 32974
+    },
+    {
+      "file": "train/physics-32598.txt",
+      "source": "32598",
+      "sha256": "91282f0f1b73b30ad4790fc7d596e09301d08290b622178843099bb81db6adab",
+      "paragraphs": 521,
+      "bytes": 261360,
+      "words": 46925
+    },
+    {
+      "file": "train/physics-47499.txt",
+      "source": "47499",
+      "sha256": "661e0fbe3c5ff45e923563a8145c4a541ef1b61958d34aac3ccfe28a1ecd7eca",
+      "paragraphs": 1926,
+      "bytes": 606832,
+      "words": 103374
+    },
+    {
+      "file": "train/physics-50880.txt",
+      "source": "50880",
+      "sha256": "92a051d50911cc0b821918806c72e3aae5aa07409caa801ed13045186f704757",
+      "paragraphs": 48,
+      "bytes": 17502,
+      "words": 2864
+    },
+    {
+      "file": "train/physics-50992.txt",
+      "source": "50992",
+      "sha256": "bcd1b839137fb742aaabc66533fb9a0cf3d0f8b29c3cc90cc9e6583e6a621b4e",
+      "paragraphs": 56,
+      "bytes": 33457,
+      "words": 5502
+    },
+    {
+      "file": "train/physics-52921.txt",
+      "source": "52921",
+      "sha256": "637ca5ce3752eb8c07582ff7e271431b3bd4232ad6c156b522fd8b8b6a015f26",
+      "paragraphs": 245,
+      "bytes": 208340,
+      "words": 37567
+    },
+    {
+      "file": "train/physics-53778.txt",
+      "source": "53778",
+      "sha256": "041857b65c59e743311accf0403484ffab7d86b56d45b727680504af9f455397",
+      "paragraphs": 2302,
+      "bytes": 166372,
+      "words": 31146
+    },
+    {
+      "file": "train/physics-65359.txt",
+      "source": "65359",
+      "sha256": "c93d2e037a0a981c75d12b0f99d6e381d4dbf99d9929f8b8cb6dce993d8248a0",
+      "paragraphs": 498,
+      "bytes": 237540,
+      "words": 40271
+    },
+    {
+      "file": "train/prose-910.txt",
+      "source": "910",
+      "sha256": "a64e3c667ec085de755329ff6ffba7f1ce055d53966d3ed0a0a41f2ce64f2c4f",
+      "paragraphs": 985,
+      "bytes": 385783,
+      "words": 69415
+    },
+    {
+      "file": "train/prose-105.txt",
+      "source": "105",
+      "sha256": "1091f4a2c35a5db07d1b0aa41b47744912a38f5078991cdd303d25f9ffddd227",
+      "paragraphs": 910,
+      "bytes": 439601,
+      "words": 78177
+    },
+    {
+      "file": "train/prose-18217.txt",
+      "source": "18217",
+      "sha256": "08e0dc7119a1ba3d5f299dfa340e2f7bd8c40182f8e94eb3049326ebfcd31d9f",
+      "paragraphs": 759,
+      "bytes": 90107,
+      "words": 17712
+    },
+    {
+      "file": "train/prose-14880.txt",
+      "source": "14880",
+      "sha256": "8916af14c65bb3e2020e4f1820dab069f56580d8d24faf062f36c6c3ad2a8b6b",
+      "paragraphs": 1152,
+      "bytes": 299196,
+      "words": 54968
+    },
+    {
+      "file": "train/prose-14766.txt",
+      "source": "14766",
+      "sha256": "c6f75abb169409a2ff1761445d7a3b62055cb941c69178ccafbdc7fc5b8afb14",
+      "paragraphs": 202,
+      "bytes": 50849,
+      "words": 9915
+    },
+    {
+      "file": "train/prose-1260.txt",
+      "source": "1260",
+      "sha256": "0a91a29477f44813ec572d7c6a334d824cd3c7ee0682b4b197c18cccd133aa1a",
+      "paragraphs": 3108,
+      "bytes": 899820,
+      "words": 160451
+    },
+    {
+      "file": "train/prose-161.txt",
+      "source": "161",
+      "sha256": "806c04bde832f256580ac1260da335a6e5f9e671384963b033b7618cee209818",
+      "paragraphs": 1627,
+      "bytes": 633636,
+      "words": 110821
+    },
+    {
+      "file": "train/prose-158.txt",
+      "source": "158",
+      "sha256": "6400931c21f7a017f275a31548d1ce04180fc1459e67f85eaf34a725231acc70",
+      "paragraphs": 2008,
+      "bytes": 794073,
+      "words": 139760
+    },
+    {
+      "file": "val/math-38536.txt",
+      "source": "38536",
+      "sha256": "70868e728c524780f07c2cbcf8098f98b96e5b589d520510f92c2246df6fee6f",
+      "paragraphs": 187,
+      "bytes": 26246,
+      "words": 5072
+    },
+    {
+      "file": "val/math-29913.txt",
+      "source": "29913",
+      "sha256": "2373f4dd71470196befd010b23ba466632c499f66345786e0b814392d2ba151b",
+      "paragraphs": 1268,
+      "bytes": 207170,
+      "words": 37922
+    },
+    {
+      "file": "val/physics-28570.txt",
+      "source": "28570",
+      "sha256": "0e5b166248f9b7eb718cbe88be3ab4b36c24a4a367e6a08579ba998cc1ac561c",
+      "paragraphs": 673,
+      "bytes": 394331,
+      "words": 69188
+    },
+    {
+      "file": "val/physics-43791.txt",
+      "source": "43791",
+      "sha256": "7c97afdceeef30698aa5e52854afac82cba6b219aae73c59af4c6a497be49839",
+      "paragraphs": 202,
+      "bytes": 155051,
+      "words": 25882
+    },
+    {
+      "file": "val/physics-10251.txt",
+      "source": "10251",
+      "sha256": "4013c61a2673ddd0a8365c0286bc694669100fe9028a54658710e4b7f4812a63",
+      "paragraphs": 352,
+      "bytes": 206108,
+      "words": 37517
+    },
+    {
+      "file": "val/math-9942.txt",
+      "source": "9942",
+      "sha256": "c20800955b4b0364ec31203b5c3cecfec56ff657a4cfac5d42ecc855b3319417",
+      "paragraphs": 136,
+      "bytes": 144504,
+      "words": 24327
+    },
+    {
+      "file": "val/logic-31796.txt",
+      "source": "31796",
+      "sha256": "4dcc0ff2f03cded41d080ffc46ca9c3b4ee2eceb794f22312a9b952229a549a1",
+      "paragraphs": 830,
+      "bytes": 406608,
+      "words": 69392
+    },
+    {
+      "file": "val/prose-768.txt",
+      "source": "768",
+      "sha256": "c981a2bebee213e0616d20230208d609322464bc85fd48298f7a2255ab7affb1",
+      "paragraphs": 1782,
+      "bytes": 623804,
+      "words": 109472
+    },
+    {
+      "file": "val/prose-514.txt",
+      "source": "514",
+      "sha256": "a0989cf079650bf19cb78f1011fd4aeb0a8574ba5cc63cbc832e7a3619a990d0",
+      "paragraphs": 3425,
+      "bytes": 996954,
+      "words": 180662
+    }
+  ],
+  "excluded": {
+    "format": 53670,
+    "editorial": 5549,
+    "held_out": 1479,
+    "context": 4540,
+    "quality": 424,
+    "ml": 203,
+    "method": 99,
+    "duplicate": 152,
+    "obsolete": 500,
+    "analogy": 58,
+    "review": 5,
+    "shared_window": 13
+  }
+}

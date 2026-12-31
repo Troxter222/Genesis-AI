@@ -12,7 +12,7 @@ The tricky part is deciding what the model gets to read. A calculus book can tea
 
 ## Try it
 
-The [pilot](configs/pilot.toml) is an 11-layer decoder with 9,885,440 parameters at a vocabulary size of 4,096. The research corpus is still in preparation.
+The [pilot](configs/pilot.toml) is an 11-layer decoder with 9,885,440 parameters at a vocabulary size of 4,096. The [pilot corpus](docs/corpus.md) contains selected passages from 120 historical books.
 
 Use Python 3.11 or newer in a virtual environment. If you already have PyTorch 2.10 installed for your GPU, keep that build.
 
@@ -27,7 +27,7 @@ The smoke test trains a byte-level BPE tokenizer on synthetic text, runs two opt
 
 ## Train on reviewed text
 
-Keep the final evaluation prompts separate. Put reviewed UTF-8 `.txt` files directly in `dataset/approved/train/` and `dataset/approved/val/`, with different sources in each. Each split needs at least 513 tokens. Preparation checks for identical files across splits. Review the contents and near-duplicates separately.
+On a fresh checkout, [build the corpus](docs/corpus.md#reproduce) first. The preparation script checks the reviewed files before learning the vocabulary. Skip the first command if `tokenized/pilot/` is already prepared.
 
 ```sh
 python prepare.py
@@ -38,7 +38,7 @@ python train.py --resume
 
 Only training text contributes to the vocabulary. Each digit stays separate, including in years and decimal fractions. A small corpus may yield fewer than 4,096 tokens. The embedding table uses the actual vocabulary size and doubles as the output projection.
 
-Preparation writes `tokenized/pilot/` and refuses to overwrite an existing directory. For a new dataset, use `prepare.py --output PATH` and `train.py --data PATH --run NEW_RUN`. Pass the corresponding `--tokenizer` and `--checkpoint` paths to `generate.py`.
+Preparation writes `tokenized/pilot/` and refuses to overwrite an existing directory. For a second copy of the same snapshot, use `prepare.py --output PATH` and `train.py --data PATH --run NEW_RUN`. Pass the corresponding `--tokenizer` and `--checkpoint` paths to `generate.py`.
 
 A fresh `python train.py` runs the whole 1,000-update pilot in FP32. Each update accumulates four batches of four 512-token windows. The trainer checks fixed validation windows and replaces `runs/pilot/latest.pt` every 100 updates and at a planned stop. Resume requires the same configuration and data. After an interruption, work since the last checkpoint is lost.
 
