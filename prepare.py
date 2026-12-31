@@ -11,11 +11,16 @@ from tools.corpus.verify import verify_snapshot
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, default=ROOT / "tokenized/pilot")
+    parser.add_argument("--config", type=Path, default=ROOT / "configs/pilot.toml")
     args = parser.parse_args()
-    cfg = load_config()
     try:
-        root = ROOT / cfg["corpus"]["directory"]
-        verify_snapshot(root)
+        cfg = load_config(args.config)
+        corpus = cfg["corpus"]
+        root = ROOT / corpus["directory"]
+        if "snapshot" in corpus:
+            verify_snapshot(root, ROOT / corpus["snapshot"], ROOT / corpus["sources"])
+        else:
+            verify_snapshot(root)
         tok = prepare(root, args.output, cfg["model"]["vocab_size"])
     except (ValueError, OSError) as exc:
         parser.error(str(exc))

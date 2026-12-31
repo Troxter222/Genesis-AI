@@ -1,0 +1,177 @@
+{
+  "sha256": "3fd10e20eb2a304bd920801ad7c4fb1588f872df1f31db6024025910bf40d714",
+  "arithmetic": {
+    "pairs": 50,
+    "plus_correct": 24,
+    "minus_correct": 20,
+    "both_correct": 2
+  },
+  "greedy": {
+    "settings": {
+      "temperature": 0,
+      "top_k": 0,
+      "top_p": 1,
+      "repetition_penalty": 1,
+      "seed": 42
+    },
+    "mean_repeated_4grams": 0.6980874316939891,
+    "samples": [
+      {
+        "prompt": "The sum of two consecutive odd numbers is",
+        "continuation": " 100000000000000000000000000000000000000000000000000000000000000",
+        "tokens": 64,
+        "repeated_4grams": 0.9508196721311475
+      },
+      {
+        "prompt": "The area of a rectangle is",
+        "continuation": " 110000000000000000000000000000000000000000000000000000000000000",
+        "tokens": 64,
+        "repeated_4grams": 0.9344262295081968
+      },
+      {
+        "prompt": "If the radius of a circle is doubled,",
+        "continuation": " the radius of a circle is equal to the radius of a circle.\n\nThe radius of a circle is equal to the radius of a circle.\n\nThe radius of a circle is equal to the radius of a circle.\n\nThe radius of a circle is equal to the",
+        "tokens": 64,
+        "repeated_4grams": 0.7377049180327868
+      },
+      {
+        "prompt": "Two plus two equals",
+        "continuation": ", and the same.\n\nThe same. The same. The same. The same. The same. The same. The same. The same. The same. The same. The same. The same. The same. The same. The same. The same. The same. The same. The same.",
+        "tokens": 64,
+        "repeated_4grams": 0.819672131147541
+      },
+      {
+        "prompt": "The difference between a square and a rectangle is",
+        "continuation": " a square.\n\nThe difference between a square and a square is a square.\n\nThe difference between a square and a square is a square.\n\nThe difference between a square and a square is a square.\n\nThe difference between a square and a square is a square.\n\nThe difference between",
+        "tokens": 64,
+        "repeated_4grams": 0.7704918032786885
+      },
+      {
+        "prompt": "If all the premises are true,",
+        "continuation": " the premises are true.\n\nThe premises are true. The premises are true.\n\nThe premises are true. The premises are true.\n\nThe premises are true. The premises are true.\n\nThe premises are true. The premises are true.\n\n",
+        "tokens": 64,
+        "repeated_4grams": 0.7868852459016393
+      },
+      {
+        "prompt": "When a beam of light passes through glass,",
+        "continuation": " the beam is reflected from the glass, and the beam is reflected from the glass.\n\nThe beam is reflected from the glass, and the beam is reflected from the glass.\n\nThe beam is reflected from the glass, and is reflected from the glass.\n\nThe beam is",
+        "tokens": 64,
+        "repeated_4grams": 0.6721311475409837
+      },
+      {
+        "prompt": "The motion of the earth around the sun",
+        "continuation": " is a motion of the earth round the sun, and the motion of the earth round the sun is a motion of the earth round the sun.\n\nThe motion of the earth round the sun is a motion of the earth round the sun, and the motion of the earth round the sun is a motion of the earth",
+        "tokens": 64,
+        "repeated_4grams": 0.639344262295082
+      },
+      {
+        "prompt": "The distance between the two stars",
+        "continuation": " is about 1000 miles.\n\nThe distance between the two stars is about 1000 miles.\n\nThe distance between the two stars is about 1000 miles.\n\nThe distance between the two stars is about 1000 miles.\n\nThe distance",
+        "tokens": 64,
+        "repeated_4grams": 0.7213114754098361
+      },
+      {
+        "prompt": "At the end of the road there was",
+        "continuation": " a little church, and a little church, and a little church, and a little church, and a little church, and a little church, and a little church, and a little church, and a little church, and a little church, and a little church, and a little church, and a little church,",
+        "tokens": 64,
+        "repeated_4grams": 0.9180327868852459
+      },
+      {
+        "prompt": "When I opened the letter,",
+        "continuation": " I found that the man had been in the house, and had gone out.\n\n\"I was just going to ask you to come in,\" said the man, \"and I was just going to ask you to come in.\"\n\n\"I don't want to come in,\" I said. \"I want",
+        "tokens": 64,
+        "repeated_4grams": 0.1311475409836066
+      },
+      {
+        "prompt": "She looked across the river and",
+        "continuation": " saw the man she had seen standing there, and she saw that he was looking at her.\n\n\"I am going to see him,\" she said. \"I am going to see him.\"\n\n\"I am going to see him,\" said the man. \"I am going to see him.\"\n\n",
+        "tokens": 64,
+        "repeated_4grams": 0.29508196721311475
+      }
+    ]
+  },
+  "sampled": {
+    "settings": {
+      "temperature": 0.75,
+      "top_k": 40,
+      "top_p": 0.9,
+      "repetition_penalty": 1.1,
+      "seed": 42
+    },
+    "mean_repeated_4grams": 0.035519125683060114,
+    "samples": [
+      {
+        "prompt": "The sum of two consecutive odd numbers is",
+        "continuation": " 28 per cent.\n\nA new pyre, or two, is a complete substitution for 1000.\n\nThis has been already referred to, and it has been mentioned above that the number of odd numbers which are known to be the products of 1000",
+        "tokens": 64,
+        "repeated_4grams": 0.032786885245901676
+      },
+      {
+        "prompt": "The area of a rectangle is",
+        "continuation": " 28·14 of a circle.\n\nThis circle contains 350 square miles. It has a diameter 26·3, and is divided into 3960 square miles.\n\nThe area of a rectangle is 36·3, and",
+        "tokens": 64,
+        "repeated_4grams": 0.06557377049180324
+      },
+      {
+        "prompt": "If the radius of a circle is doubled,",
+        "continuation": " the two forces would be unequal; and if there were any, a line would be drawn.\n\nIn this case the radius of the circle must be diminished. The radius of the circle is greater than that of the radius of the circle. In other words, if the radius of",
+        "tokens": 64,
+        "repeated_4grams": 0.09836065573770492
+      },
+      {
+        "prompt": "Two plus two equals",
+        "continuation": ", that we could not get at them, are they only two? But what are we to do with one of the plus two?\n\nI will now give you a few remarks. There are several classes of people who have lived in the country, and who live in villages; and it is not uncommon for",
+        "tokens": 64,
+        "repeated_4grams": 0.0
+      },
+      {
+        "prompt": "The difference between a square and a rectangle is",
+        "continuation": " a point of contact. If the difference of the two is equal, and that is a point of contact, it will be a point of contact. The difference in the two is equal; if both are equal, it is a point of contact. The difference in the two is a line of contact.\n\nThe",
+        "tokens": 64,
+        "repeated_4grams": 0.21311475409836067
+      },
+      {
+        "prompt": "If all the premises are true,",
+        "continuation": " the house was still in the hands of Mr. Kirkwood. It stood on a very steep hill, with the river running between it and the town, so that you could see it from its side at a distance. The house itself, however, was built of stone, with the exception of one or two small",
+        "tokens": 64,
+        "repeated_4grams": 0.0
+      },
+      {
+        "prompt": "When a beam of light passes through glass,",
+        "continuation": " the light, on the edge of a cloud, is as bright and brilliant as that which passes through the air in its passage through space.\n\nNow we are going to move round a point whose centre is in the direction of the line of sight; and it is not necessary for us to look at the place where",
+        "tokens": 64,
+        "repeated_4grams": 0.0
+      },
+      {
+        "prompt": "The motion of the earth around the sun",
+        "continuation": " is said to have been so slow that he would not see it, as in the case of a star. The sun, it is true, has not seen this motion in the sky; but the moon is about one-fifth part of a second.\n\nIn fact, the sun is not far from",
+        "tokens": 64,
+        "repeated_4grams": 0.0
+      },
+      {
+        "prompt": "The distance between the two stars",
+        "continuation": " is 4-1/2 kilometers per second. In addition to the distance between the two stars it is possible to see the distance of the three stars as they are in the 3d of January, and the distance between them at the time of their rising. The distance of the two stars is",
+        "tokens": 64,
+        "repeated_4grams": 0.0
+      },
+      {
+        "prompt": "At the end of the road there was",
+        "continuation": " a sight of blood on the ground. It was a black-hued-horse-tar, and had been drawn up in front of a man.\n\n\"Hi, Jim,\" shouted some one. \"Hi, Jim, you don't know who I am!\"\n\nJim stared",
+        "tokens": 64,
+        "repeated_4grams": 0.016393442622950838
+      },
+      {
+        "prompt": "When I opened the letter,",
+        "continuation": " I was amazed to see how long the writer had been in my power, and how little he knew of the matter.\n\n\"I have just returned from a voyage up the river,\" he explained. \"But it seems that the boat is still at work. It will take some time before we can start.\"",
+        "tokens": 64,
+        "repeated_4grams": 0.0
+      },
+      {
+        "prompt": "She looked across the river and",
+        "continuation": " saw a small dark figure sitting on a little island. It was a boy with a white beard, and he was walking slowly along the bank.\n\n‘He’s just come,’ said Nahnya. ‘I don’t think he’ll be back for long.’\n\n‘It’",
+        "tokens": 64,
+        "repeated_4grams": 0.0
+      }
+    ]
+  }
+}

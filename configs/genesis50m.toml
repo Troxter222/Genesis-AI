@@ -1,0 +1,35 @@
+[experiment]
+name = "genesis-50m-v0.2"
+seed = 42
+random_init = true
+
+[corpus]
+directory = "dataset/v0.2"
+sources = "tools/corpus/sources-v0.2.json"
+snapshot = "tools/corpus/approved-v0.2.json"
+
+[model]
+vocab_size = 8192
+width = 512
+heads = 8
+layers = 14
+ffn = 1408
+context = 1024
+
+[training]
+# Sized for one H100: 32 x 1024 tokens per micro-batch, 2 micro-batches,
+# 65,536 tokens per update. 15,000 updates draw 983M tokens, about 3.2 passes
+# over the 305M training tokens. On a 4 GB card without bf16, use batch_size = 2,
+# accumulation = 32 and precision = "fp32"; the updates are the same size.
+steps = 15000
+batch_size = 32
+accumulation = 2
+precision = "bf16"
+compile = true
+learning_rate = 0.0006
+min_lr = 0.00006
+warmup = 0.01
+weight_decay = 0.1
+clip = 1.0
+eval_interval = 250
+eval_batches = 16

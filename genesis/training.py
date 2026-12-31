@@ -1,6 +1,7 @@
 import math
 import os
 import time
+from contextlib import nullcontext
 
 import torch
 from torch.nn import functional as F
@@ -22,17 +23,25 @@ def learning_rate(step, cfg):
 
 
 def loss(model, x, y):
-    return F.cross_entropy(model(x).flatten(0, 1), y.flatten())
+    return F.cross_entropy(model(x).flatten(0, 1).float(), y.flatten())
+
+
+def autocast(cfg, device):
+    """bf16 autocast for GPUs with bf16 tensor cores; the default stays fp32."""
+    if cfg.get("precision", "fp32") == "bf16":
+        return torch.autocast(device_type=device, dtype=torch.bfloat16)
+    return nullcontext()
 
 
 @torch.no_grad()
 def evaluate(model, val, cfg, device):
     model.eval()
     rng = torch.Generator().manual_seed(0)
-    values = [
-        loss(model, *val.sample(cfg["batch_size"], rng, device))
-        for _ in range(cfg["eval_batches"])
-    ]
+    with autocast(cfg, device):
+        values = [
+            loss(model, *val.sample(cfg["batch_size"], rng, device))
+            for _ in range(cfg["eval_batches"])
+        ]
     model.train()
     return torch.stack(values).mean().item()
 
@@ -60,6 +69,10 @@ def train(
     rng = torch.Generator().manual_seed(seed)
     model = Genesis(**config["model"]).to(device)
     params = list(model.parameters())
+    fast = cfg.get("precision", "fp32") == "bf16" and device == "cuda"
+    if fast:
+        torch.backends.cuda.matmul.allow_tf32 = True
+        torch.backends.cudnn.allow_tf32 = True
     optimizer = torch.optim.AdamW(
         [
             {
@@ -70,6 +83,7 @@ def train(
         ],
         lr=cfg["learning_rate"],
         betas=(0.9, 0.95),
+        fused=fast,
     )
     checkpoint = run / "latest.pt"
     start = offset = 0
@@ -104,6 +118,8 @@ def train(
         del state
     if not resume:
         run.mkdir(parents=True, exist_ok=False)
+    # The compiled wrapper shares weights with model; checkpoints keep plain keys.
+    forward = torch.compile(model) if cfg.get("compile", False) else model
 
     end = offset + cfg["steps"]
     if stop_after is not None:
@@ -125,7 +141,8 @@ def train(
         total = torch.zeros((), device=device)
         for _ in range(cfg["accumulation"]):
             x, y = train_set.sample(cfg["batch_size"], rng, device)
-            value = loss(model, x, y) / cfg["accumulation"]
+            with autocast(cfg, device):
+                value = loss(forward, x, y) / cfg["accumulation"]
             value.backward()
             total += value.detach()
         torch.nn.utils.clip_grad_norm_(params, cfg["clip"], error_if_nonfinite=True)
@@ -146,7 +163,7 @@ def train(
             previous = done
             since = time.monotonic()
         if done % cfg["eval_interval"] == 0 or done == end:
-            score = evaluate(model, val, cfg, device)
+            score = evaluate(forward, val, cfg, device)
             print(f"validation loss {score:.4f}", flush=True)
             save_checkpoint(
                 checkpoint,

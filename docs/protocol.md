@@ -10,6 +10,30 @@ A keyword search can flag a passage for review, but it can easily miss a worked 
 
 For each source I'll record the edition, where it came from, its terms of use, its checksum, and why I included or rejected it. I'll split sources and problem families before cutting text into chunks, then check for duplicates across splits.
 
+### Corpus v0.2 policy
+
+Version 0.2 widens the sciences and adds modern mathematical reference text. Biology was outside the pilot. It now comes in, evolution included, because natural selection shows adaptive structure arising without a designer. The nervous system stays out. Neurons are where people first found the idea that this experiment hopes the model will rediscover.
+
+| Area | Decision |
+| --- | --- |
+| Mathematics and mathematical logic | Keep |
+| Probability theory: distributions, expectation, limit theorems, Bayes' formula | Keep |
+| Descriptive statistics: mean, variance | Keep |
+| Statistical estimation: regression, least squares, maximum likelihood, estimators, generalized linear models | Exclude |
+| Information theory | Keep, with the paragraph rules |
+| Physics, thermodynamics, self-organization of physical systems | Keep |
+| Chemistry and biochemistry | Keep |
+| Genetics, heredity, mutation, natural selection, evolutionary biology, cell biology | Keep |
+| Classical algorithms as mathematics (Euclid's algorithm, computability) | Keep |
+| Program source code | Exclude from v0.2; modern code is full of machine learning |
+| Numerical optimization, including Newton's method and iterative approximation | Exclude; analytic extrema by calculus stay |
+| Cybernetics and control theory | Exclude; both fields grew up alongside neuron models and backpropagation |
+| Nervous system, neurobiology, psychology of learning, cognitive science, animal behaviour | Exclude |
+| Genetic algorithms, evolutionary computation | Exclude |
+| Artificial intelligence and machine learning | Exclude |
+
+If the model invents a genetic algorithm from biological evolution alone, that counts as a result of the experiment too. It would be scored under the same three questions below.
+
 Only reviewed training text goes into the tokenizer and the model. I'll start with random weights and leave out teacher-generated answers and distillation. During evaluation the model won't have access to external search.
 
 ## Can it derive a formula?

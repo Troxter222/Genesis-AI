@@ -22,6 +22,18 @@ I continued the same model for another 1,000 updates on the same books at a lowe
 
 [See the comparison, probes and samples](docs/experiments/002/README.md)
 
+## Corpus v0.2
+
+The next model, Genesis 50M, will read 3,969 historical books and the ProofWiki library of definitions and proofs: 215M words and 305M training tokens, about 44 times the pilot. Biology is new, evolution included. The nervous system, behaviour, statistical estimation, numerical optimization and control theory stay out, as the [v0.2 policy](docs/protocol.md#corpus-v02-policy) explains. Mathematics is still only 1.5% of the text.
+
+[See the sources, rules and numbers](docs/corpus-v0.2.md)
+
+## Third training run
+
+Genesis 50M trained on corpus v0.2 for 15,000 updates, 983M tokens, in 41 minutes on a rented H100 for $3.61. On the pilot's validation books it scores 1.124 bits per byte, against 1.583 for Genesis 10M. Sampled text is fluent English and stays on topic for a few sentences. Arithmetic is no better than chance, and greedy decoding still loops. The model has learned how each field sounds, not how to reason in it. The next corpus needs more mathematics.
+
+[See the results, probes and samples](docs/experiments/003/README.md)
+
 ## Try it
 
 The [pilot](configs/pilot.toml) is an 11-layer decoder with 9,885,440 parameters at a vocabulary size of 4,096. The [pilot corpus](docs/corpus.md) contains selected passages from 120 historical books.

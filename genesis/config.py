@@ -1,17 +1,26 @@
-"""Check the pilot configuration without loading any training data."""
+"""Check an experiment configuration without loading any training data."""
 
 import tomllib
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+# Reviewed corpora: directory -> (source list, approved snapshot). The pilot
+# config predates the keys, so v0.1 accepts them missing.
+CORPORA = {
+    "dataset/approved": (None, None),
+    "dataset/v0.2": ("tools/corpus/sources-v0.2.json", "tools/corpus/approved-v0.2.json"),
+}
 
 
 def validate(config):
     experiment = config["experiment"]
     if experiment["random_init"] is not True:
         raise ValueError("The experiment requires random initial weights.")
-    if config["corpus"]["directory"] != "dataset/approved":
-        raise ValueError("Only dataset/approved is allowed.")
+    corpus = config["corpus"]
+    if corpus["directory"] not in CORPORA:
+        raise ValueError(f"The corpus must be one of {sorted(CORPORA)}.")
+    if (corpus.get("sources"), corpus.get("snapshot")) != CORPORA[corpus["directory"]]:
+        raise ValueError("Each corpus pins its own source list and snapshot.")
     model = config["model"]
     for key in ("vocab_size", "width", "heads", "layers", "context", "ffn"):
         if type(model[key]) is not int or model[key] <= 0:
@@ -28,6 +37,10 @@ def validate(config):
     for key in ("steps", "batch_size", "accumulation", "eval_interval", "eval_batches"):
         if type(training[key]) is not int or training[key] <= 0:
             raise ValueError(f"{key} must be a positive integer.")
+    if training.get("precision", "fp32") not in ("fp32", "bf16"):
+        raise ValueError("precision must be fp32 or bf16.")
+    if type(training.get("compile", False)) is not bool:
+        raise ValueError("compile must be true or false.")
     if training["clip"] <= 0 or training["weight_decay"] < 0:
         raise ValueError("Invalid gradient clipping or weight decay.")
     if (

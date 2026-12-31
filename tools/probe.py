@@ -69,8 +69,8 @@ def arithmetic(model, tokenizer):
     }
 
 
-def probe(checkpoint):
-    model, tok = load_model(checkpoint, ROOT / "tokenized/pilot/tokenizer.json")
+def probe(checkpoint, tokenizer=ROOT / "tokenized/pilot/tokenizer.json"):
+    model, tok = load_model(checkpoint, tokenizer)
     result = {"sha256": digest(checkpoint), "arithmetic": arithmetic(model, tok)}
     for method, settings in [
         ("greedy", Sampling()),
@@ -102,6 +102,9 @@ def probe(checkpoint):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("checkpoint", type=Path)
+    parser.add_argument(
+        "--tokenizer", type=Path, default=ROOT / "tokenized/pilot/tokenizer.json"
+    )
     args = parser.parse_args()
     torch.set_num_threads(2)
-    print(json.dumps(probe(args.checkpoint), indent=2, ensure_ascii=False))
+    print(json.dumps(probe(args.checkpoint, args.tokenizer), indent=2, ensure_ascii=False))
