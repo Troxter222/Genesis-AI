@@ -10,6 +10,12 @@ What I'm curious about is whether, given the right problems, it could independen
 
 The tricky part is deciding what the model gets to read. A calculus book can teach the chain rule. What if the next chapter uses it to adjust a formula until it fits a set of observations? For the first run, I'd keep the calculus and leave that example out. The [draft protocol](docs/protocol.md) explains where I draw the line and how I'll judge the answers.
 
+## First training run
+
+Genesis 10M completed 1,000 updates in 7 minutes 20 seconds on a GTX 1650. Validation loss fell from 5.58 to 4.15 on a fixed sample. The model still got stuck repeating a phrase when asked about odd numbers.
+
+[See the loss curve, metrics and generated text](docs/experiments/001/README.md)
+
 ## Try it
 
 The [pilot](configs/pilot.toml) is an 11-layer decoder with 9,885,440 parameters at a vocabulary size of 4,096. The [pilot corpus](docs/corpus.md) contains selected passages from 120 historical books.
