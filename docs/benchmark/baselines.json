@@ -1,0 +1,58 @@
+{
+ "arithmetic": {
+  "follow": 0,
+  "tasks": 77,
+  "recent": 0,
+  "shortest": 0,
+  "overlap": 0
+ },
+ "all": {
+  "follow": 70,
+  "tasks": 503,
+  "recent": 63,
+  "shortest": 60,
+  "overlap": 48
+ },
+ "equations": {
+  "follow": 4,
+  "tasks": 80,
+  "recent": 8,
+  "shortest": 0,
+  "overlap": 5
+ },
+ "sequences": {
+  "follow": 0,
+  "tasks": 72,
+  "recent": 0,
+  "shortest": 0,
+  "overlap": 0
+ },
+ "simplification": {
+  "follow": 0,
+  "tasks": 73,
+  "recent": 0,
+  "shortest": 5,
+  "overlap": 0
+ },
+ "logic": {
+  "follow": 40,
+  "tasks": 80,
+  "recent": 10,
+  "shortest": 34,
+  "overlap": 20
+ },
+ "formulas": {
+  "follow": 7,
+  "tasks": 41,
+  "recent": 6,
+  "shortest": 6,
+  "overlap": 18
+ },
+ "proofs": {
+  "follow": 19,
+  "tasks": 80,
+  "recent": 39,
+  "shortest": 15,
+  "overlap": 5
+ }
+}

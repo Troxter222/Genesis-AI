@@ -24,7 +24,7 @@ I continued the same model for another 1,000 updates on the same books at a lowe
 
 ## Corpus v0.2
 
-The next model, Genesis 50M, will read 3,969 historical books and the ProofWiki library of definitions and proofs: 215M words and 305M training tokens, about 44 times the pilot. Biology is new, evolution included. The nervous system, behaviour, statistical estimation, numerical optimization and control theory stay out, as the [v0.2 policy](docs/protocol.md#corpus-v02-policy) explains. Mathematics is still only 1.5% of the text.
+Genesis 50M read 3,969 historical books and the ProofWiki library of definitions and proofs: 215M words and 305M training tokens, about 44 times the pilot. Biology is new, evolution included. The nervous system, behaviour, statistical estimation, numerical optimization and control theory stay out, as the [v0.2 policy](docs/protocol.md#corpus-v02-policy) explains. Mathematics is only 1.5% of the words and 2.0% of the training tokens.
 
 [See the sources, rules and numbers](docs/corpus-v0.2.md)
 
@@ -33,6 +33,12 @@ The next model, Genesis 50M, will read 3,969 historical books and the ProofWiki 
 Genesis 50M trained on corpus v0.2 for 15,000 updates, 983M tokens, in 41 minutes on a rented H100 for $3.61. On the pilot's validation books it scores 1.124 bits per byte, against 1.583 for Genesis 10M. Sampled text is fluent English and stays on topic for a few sentences. Arithmetic is no better than chance, and greedy decoding still loops. The model has learned how each field sounds, not how to reason in it. The next corpus needs more mathematics.
 
 [See the results, probes and samples](docs/experiments/003/README.md)
+
+## Benchmark
+
+Lower loss says the model sounds more like its books. It does not say the model reasons. The frozen Genesis Benchmark has 623 tasks in arithmetic, equations, sequences, algebraic simplification, logic, formulas and proof steps. Simple strategies that read no model, such as picking the shortest answer or copying from the prompt, stay at or below chance, with one noted exception. None of the task texts appear in any training corpus. All three checkpoints so far score at chance in every area. That is the baseline the next corpus has to move.
+
+[See the tasks, rules and results](docs/benchmark.md)
 
 ## Try it
 

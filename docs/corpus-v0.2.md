@@ -39,7 +39,7 @@ Genesis 50M draws 15,000 updates of 65,536 tokens, 983M tokens with replacement,
 
 ProofWiki contributes 1.83M words in 38,389 paragraphs, all in training. The snapshot has 3,442,695 paragraphs and 1,215,376,134 bytes. The [approved snapshot](../tools/corpus/approved-v0.2.json) records each file and its checksum.
 
-Mathematics is 1.5% of the words. Prose and history dominate, so a 50M model will learn English style long before it learns proof. A later version needs more mathematics from sources that pass the same review.
+Mathematics is 1.5% of the words and 2.0% of the training tokens (6,182,023, of which ProofWiki supplies 4,013,132). Prose and history dominate, so a 50M model will learn English style long before it learns proof. A later version needs more mathematics from sources that pass the same review.
 
 ## Selection decisions
 

@@ -14,7 +14,7 @@ The [configuration](../../../configs/genesis50m.toml) describes a 14-layer decod
 
 The model saw 15,000 updates of 65,536 tokens, 983,040,000 targets sampled with replacement from 305M training tokens, about 3.2 passes. The learning rate warms up to 0.0006 over 150 updates and decays by cosine to 0.00006. AdamW uses betas 0.9 and 0.95, weight decay 0.1 on matrices and gradient clipping at 1.0.
 
-Training ran on one rented H100 SXM 80 GB with PyTorch 2.10, bf16 autocast, `torch.compile` and fused AdamW. Each update holds 32 sequences in two micro-batches. The median speed was 404,000 tokens per second, and the updates took about 41 minutes. Rental, setup and a speed test cost $3.61. On the local GTX 1650 the same schedule would take about 69 hours.
+Training ran on one rented H100 SXM 80 GB with PyTorch 2.10, bf16 autocast, `torch.compile` and fused AdamW. Each update holds 64 sequences of 1,024 tokens, in two micro-batches of 32. The median speed was 404,000 tokens per second, and the updates took about 41 minutes. Rental, setup and a speed test cost $3.61. On the local GTX 1650 the same schedule would take about 69 hours.
 
 Before the run I checked bf16 against fp32 on the first updates: training losses agreed to the third decimal. The checkpoint keeps fp32 weights. Its SHA-256 matched the server copy after download.
 
@@ -52,7 +52,7 @@ The [probe](../../../tools/probe.py) is the one from run 002, with the v0.2 toke
 | Greedy: repeated four-token sequences | 58.2% | 69.8% |
 | Sampled: repeated four-token sequences | 0.4% | 3.6% |
 
-Arithmetic did not improve. On `17 + 3 =` against `17 - 3 =` the model picks the right ending for 24 additions and 20 subtractions, close to chance. The corpus contains almost no written arithmetic in this format.
+Arithmetic did not improve. On `17 + 3 =` against `17 - 3 =` the model picks the right ending for 24 additions and 20 subtractions, close to chance. The corpus contains almost no written arithmetic in this format. An outside review rescored the same pairs in other formats. Without spaces, `17+3=`, the model chose the addition answer for all 50 additions and only 3 subtractions, so it prefers one ending, not the operation. No format got more than 3 pairs right.
 
 Greedy decoding loops on every prompt and produces runs of zeros after numeric prompts. The tokenizers differ, so repetition rates are not strictly comparable between the two models.
 
@@ -62,11 +62,13 @@ Sampled text keeps grammar, dialogue and topic for several sentences. It is not 
 
 > **If the radius of a circle is doubled,** the two forces would be unequal; and if there were any, a line would be drawn. In this case the radius of the circle must be diminished. The radius of the circle is greater than that of the radius of the circle.
 
+On the [Genesis Benchmark](../../benchmark.md), built after this run, Genesis 50M scores at chance in every area, as do both 10M checkpoints.
+
 ## What this shows
 
-- Scaling works as expected for this setup. Five times the parameters and 44 times the text cut bits per byte by about a third on held-out books.
+- Scaling works as expected for this setup. Five times the parameters and 44 times the text cut bits per byte by about a third on held-out books. The model, corpus, tokenizer and compute budget all changed at once, so this run cannot say how much each one contributed.
 - The model learned English and the style of each field before it learned to reason in any of them. Its mathematics is vocabulary and form without content.
-- Mathematics is 1.5% of the corpus. The next corpus needs more of it, and more worked arithmetic and algebra in particular, before a larger model can be expected to derive anything.
+- Mathematical sources are 6,182,023 of the 305,454,801 training tokens, 2.0%, and ProofWiki supplies 4,013,132 of them. Only four validation books are mathematics. The next corpus needs more of it, and more worked arithmetic and algebra in particular, before a larger model can be expected to derive anything.
 
 ## Reproduce
 
