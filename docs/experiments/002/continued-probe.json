@@ -1,0 +1,177 @@
+{
+  "sha256": "c5a9b5a7c2adc4d3ae7bb494d13591b72ae24b1f6029204a377593d0ca967509",
+  "arithmetic": {
+    "pairs": 50,
+    "plus_correct": 9,
+    "minus_correct": 41,
+    "both_correct": 3
+  },
+  "greedy": {
+    "settings": {
+      "temperature": 0,
+      "top_k": 0,
+      "top_p": 1,
+      "repetition_penalty": 1,
+      "seed": 42
+    },
+    "mean_repeated_4grams": 0.5819672131147541,
+    "samples": [
+      {
+        "prompt": "The sum of two consecutive odd numbers is",
+        "continuation": " 1,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,0",
+        "tokens": 64,
+        "repeated_4grams": 0.9016393442622951
+      },
+      {
+        "prompt": "The area of a rectangle is",
+        "continuation": " the same as the sum of the two sides of the triangle.\n\nThe sum of the sides of the triangle is the same as the sum of the sides of the triangle.\n\nThe sum of the sides of the triangle is the same as the sum of the sides of the triangle.\n\nThe sum of",
+        "tokens": 64,
+        "repeated_4grams": 0.6229508196721312
+      },
+      {
+        "prompt": "If the radius of a circle is doubled,",
+        "continuation": " the angle of the angle is equal to the angle of the angle of the angle of the angle.\n\nIf the angle be a right angle, the angle of the angle of the angle of the angle of the angle of the angle of the angle of the angle of the angle of the angle of the angle of the",
+        "tokens": 64,
+        "repeated_4grams": 0.6229508196721312
+      },
+      {
+        "prompt": "Two plus two equals",
+        "continuation": ", and the other two, and the other two, and the other, are equal.\n\nThe two numbers are equal, and the other are equal, are equal to the same.\n\nThe two numbers are equal, and the other are equal.\n\nThe two numbers are equal, and the other are",
+        "tokens": 64,
+        "repeated_4grams": 0.4918032786885246
+      },
+      {
+        "prompt": "The difference between a square and a rectangle is",
+        "continuation": " a right angle.\n\nThe sum of the two sides is a right angle.\n\nThe sum of the two sides of a triangle is a right angle.\n\nThe sum of the angles of a triangle is a right angle.\n\nIf a triangle be a right angle, the angle of a triangle is",
+        "tokens": 64,
+        "repeated_4grams": 0.4098360655737705
+      },
+      {
+        "prompt": "If all the premises are true,",
+        "continuation": " the two are the same, and the other, the same thing, and the other, the same thing, and the other, the same thing, and the other, the same thing, and the other, the same thing, and the other, and the other, and the other, and the other, and the",
+        "tokens": 64,
+        "repeated_4grams": 0.7540983606557377
+      },
+      {
+        "prompt": "When a beam of light passes through glass,",
+        "continuation": " the air is not so small that it is not so much more than a little more than a little more than a little more than a little more than a little more than a little more than a little more than a little more than a little more.\n\n“I am sure that I have no doubt that the air",
+        "tokens": 64,
+        "repeated_4grams": 0.4918032786885246
+      },
+      {
+        "prompt": "The motion of the earth around the sun",
+        "continuation": ", and the moon, is the same as the sun, the sun, the sun, and the moon, the sun, the sun, and the moon, the sun, the sun, and the moon, the sun, the sun, and the moon, the sun, the sun, and the moon, the sun",
+        "tokens": 64,
+        "repeated_4grams": 0.7377049180327868
+      },
+      {
+        "prompt": "The distance between the two stars",
+        "continuation": ", and the distance of the sun, is the same as the sun.\n\nThe sun is the same as the sun, and the moon is the same as the sun.\n\nThe sun is the sun, and the moon is the moon.\n\nThe sun is the moon, and the moon is the",
+        "tokens": 64,
+        "repeated_4grams": 0.4098360655737705
+      },
+      {
+        "prompt": "At the end of the road there was",
+        "continuation": " a great deal of the Nautilus, and the Nautilus was in the same direction.\n\n“I have been a little more than a hundred years ago,” said the vicar.\n\n“I have been a little more than a hundred years ago. I have been a little more than a hundred years ago. I have",
+        "tokens": 64,
+        "repeated_4grams": 0.360655737704918
+      },
+      {
+        "prompt": "When I opened the letter,",
+        "continuation": " I was in my hand, and I had a little more than a little more than a little, and I had a little more than a little more than a little more than a little, and I had a little more than a little more than a little more than a little more. I had a little more than a",
+        "tokens": 64,
+        "repeated_4grams": 0.6721311475409837
+      },
+      {
+        "prompt": "She looked across the river and",
+        "continuation": " looked at the door.\n\n“I’m going to see you,” said the Rat. “I’m going to be a little more. I’m going to be a little more. I’m going to be a little more. I’m going to be a little more. I’m",
+        "tokens": 64,
+        "repeated_4grams": 0.5081967213114754
+      }
+    ]
+  },
+  "sampled": {
+    "settings": {
+      "temperature": 0.75,
+      "top_k": 40,
+      "top_p": 0.9,
+      "repetition_penalty": 1.1,
+      "seed": 42
+    },
+    "mean_repeated_4grams": 0.0040983606557377095,
+    "samples": [
+      {
+        "prompt": "The sum of two consecutive odd numbers is",
+        "continuation": " 283,7000 times the third. The difference of the numbers in the second is $3100$, and the second, that is, to the second, the second of these 490.\n\nIt is called a number of times that which may be made to obtain",
+        "tokens": 64,
+        "repeated_4grams": 0.0
+      },
+      {
+        "prompt": "The area of a rectangle is",
+        "continuation": " the radius of the circle of the radius, and the sides of a line on the sides.\n\nA circle is a right angle, and the lines which make the same angle with its axis, is called a straight line.\n\nCor. 9.—If any angle of the arcs of the sphere",
+        "tokens": 64,
+        "repeated_4grams": 0.0
+      },
+      {
+        "prompt": "If the radius of a circle is doubled,",
+        "continuation": " the circumference of the circle would be the angle, and the angle $DD$ is the base of the angle.\n\n3. If a point in an angle are equal to two right angles to any point; and the angle a b d d is not equal to the triangle, the arcs of the point",
+        "tokens": 64,
+        "repeated_4grams": 0.0
+      },
+      {
+        "prompt": "Two plus two equals",
+        "continuation": ", or less, and so on. But if the one is not in its own way, the other is the other.\n\nIf a man be left out of one of the two ways in each case he cannot be used to do as an ellipse, but that is to say that he is an inde",
+        "tokens": 64,
+        "repeated_4grams": 0.0
+      },
+      {
+        "prompt": "The difference between a square and a rectangle is",
+        "continuation": " a constant for $12$ minutes; that is, the sum of each of the squares in the sum of the numbers is $30$.\n\nIt is true that the sum of the number $13$ and $20$ are $90$ times the number. If $12$",
+        "tokens": 64,
+        "repeated_4grams": 0.032786885245901676
+      },
+      {
+        "prompt": "If all the premises are true,",
+        "continuation": " the proposition is necessary to form, that of A being B, the two numbers are equal, and the same is true; and that if the first is equal to the sum of the two points of one of them, it will be seen that the second is 00 times the other. This is the second place",
+        "tokens": 64,
+        "repeated_4grams": 0.0
+      },
+      {
+        "prompt": "When a beam of light passes through glass,",
+        "continuation": " the lens is seen in a moment when the ray is made up in the air, and the other will move through it.\n\nThe air will have a long time to make it up with a white wire. The water may be very largely found at the surface, and also that it is still near",
+        "tokens": 64,
+        "repeated_4grams": 0.0
+      },
+      {
+        "prompt": "The motion of the earth around the sun",
+        "continuation": ", is very strongly understood. The moon's weight can be so easily explained.\n\nThere are the stars of the earth's motion, and they may not be considered as a planet, whereas we are only to pass throughout the sun; but there is no effect on which it has been made for us",
+        "tokens": 64,
+        "repeated_4grams": 0.0
+      },
+      {
+        "prompt": "The distance between the two stars",
+        "continuation": ", the stars on the meridian, and the star being so small as the second.\n\nThe length of the planet's orbit is the same as that of 170 miles, and its axis in the heavens, or 15 minutes of the ecliptic. It will not be more than 80",
+        "tokens": 64,
+        "repeated_4grams": 0.0
+      },
+      {
+        "prompt": "At the end of the road there was",
+        "continuation": " a little lack of wine. It was at first a long-fifth of the fire, and he was to make a panels upon him. It was a great deal that had been damned in a very fine place, while the house was not a bag of a har",
+        "tokens": 64,
+        "repeated_4grams": 0.0
+      },
+      {
+        "prompt": "When I opened the letter,",
+        "continuation": " I had left the door and had brought him a cousin. He came to the parent, and I had not been more than ever.\n\n“I had just seen you,” he continued, in a voice of his hand, “but I am not quite a good thing, and I have done any",
+        "tokens": 64,
+        "repeated_4grams": 0.0
+      },
+      {
+        "prompt": "She looked across the river and",
+        "continuation": " looked up on his head, and began to sleep.\n\n“What can you do? Is it not?”\n\n“Oh! I’ll tell you what is the matter to be at the end.”\n\n“I am a little better,” said the Rat in the air.\n\n“Ah",
+        "tokens": 64,
+        "repeated_4grams": 0.016393442622950838
+      }
+    ]
+  }
+}

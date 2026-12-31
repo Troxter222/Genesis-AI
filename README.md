@@ -16,6 +16,12 @@ Genesis 10M completed 1,000 updates in 7 minutes 20 seconds on a GTX 1650. Valid
 
 [See the loss curve, metrics and generated text](docs/experiments/001/README.md)
 
+## Second training run
+
+I continued the same model for another 1,000 updates on the same books at a lower learning rate. Perplexity on the full validation books fell from 61.61 to 49.29. Arithmetic did not improve: in 3 of 50 pairs like `17 + 3 =` and `17 - 3 =` the model preferred the right answer for both. With greedy decoding it still repeats itself. Sampled text stays closer to the topic of the prompt but is not yet correct. The next step is a larger corpus with more mathematics, not more passes over the same 6.9M tokens.
+
+[See the comparison, probes and samples](docs/experiments/002/README.md)
+
 ## Try it
 
 The [pilot](configs/pilot.toml) is an 11-layer decoder with 9,885,440 parameters at a vocabulary size of 4,096. The [pilot corpus](docs/corpus.md) contains selected passages from 120 historical books.
@@ -45,6 +51,14 @@ python train.py --resume
 Only training text contributes to the vocabulary. Each digit stays separate, including in years and decimal fractions. A small corpus may yield fewer than 4,096 tokens. The embedding table uses the actual vocabulary size and doubles as the output projection.
 
 Preparation writes `tokenized/pilot/` and refuses to overwrite an existing directory. For a second copy of the same snapshot, use `prepare.py --output PATH` and `train.py --data PATH --run NEW_RUN`. Pass the corresponding `--tokenizer` and `--checkpoint` paths to `generate.py`.
+
+Score a checkpoint on all validation books, run the arithmetic and repetition probe, or sample instead of always taking the most likely token:
+
+```sh
+python evaluate.py runs/pilot/latest.pt
+python -m tools.probe runs/pilot/latest.pt
+python generate.py "The area of a rectangle is" --temperature 0.75 --top-k 40 --top-p 0.9 --repetition-penalty 1.1
+```
 
 A fresh `python train.py` runs the whole 1,000-update pilot in FP32. Each update accumulates four batches of four 512-token windows. The trainer checks fixed validation windows and replaces `runs/pilot/latest.pt` every 100 updates and at a planned stop. Resume requires the same configuration and data. After an interruption, work since the last checkpoint is lost.
 

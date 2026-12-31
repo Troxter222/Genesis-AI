@@ -37,8 +37,8 @@ def validate(config):
         raise ValueError("Invalid learning rate schedule.")
 
 
-def load_config():
-    with (ROOT / "configs/pilot.toml").open("rb") as file:
+def load_config(path=ROOT / "configs/pilot.toml"):
+    with path.open("rb") as file:
         config = tomllib.load(file)
     validate(config)
     return config

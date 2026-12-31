@@ -5,6 +5,7 @@ import time
 import torch
 from torch.nn import functional as F
 
+from .corpus import digest
 from .model import Genesis
 
 
@@ -43,7 +44,15 @@ def save_checkpoint(path, state):
 
 
 def train(
-    config, train_set, val, run, fingerprints, device, resume=False, stop_after=None
+    config,
+    train_set,
+    val,
+    run,
+    fingerprints,
+    device,
+    resume=False,
+    stop_after=None,
+    extend_from=None,
 ):
     cfg = config["training"]
     seed = config["experiment"]["seed"]
@@ -63,20 +72,42 @@ def train(
         betas=(0.9, 0.95),
     )
     checkpoint = run / "latest.pt"
-    start = 0
-    if resume:
-        state = torch.load(checkpoint, map_location="cpu", weights_only=True)
-        if state["config"] != config or state["files"] != fingerprints:
-            raise ValueError("Checkpoint configuration or tokenized data changed.")
+    start = offset = 0
+    parent = None
+    if resume and extend_from is not None:
+        raise ValueError("Choose resume or extend_from, not both.")
+    if resume or extend_from is not None:
+        source = checkpoint if resume else extend_from
+        state = torch.load(source, map_location="cpu", weights_only=True)
+        old = state["config"]
+        if state["files"] != fingerprints or old["model"] != config["model"]:
+            raise ValueError("Model configuration or tokenized data changed.")
+        if resume:
+            if old != config:
+                raise ValueError("Checkpoint configuration changed.")
+            start = state["step"]
+            offset = state.get("schedule_start", 0)
+            parent = state.get("parent_sha256")
+        else:
+            if (
+                old["experiment"] != config["experiment"]
+                or old["corpus"] != config["corpus"]
+            ):
+                raise ValueError("Experiment or corpus changed.")
+            if old["training"]["weight_decay"] != cfg["weight_decay"]:
+                raise ValueError("Cannot change optimizer weight decay.")
+            start = offset = state["step"]
+            parent = digest(source)
         model.load_state_dict(state["model"])
         optimizer.load_state_dict(state["optimizer"])
         rng.set_state(state["rng"])
-        start = state["step"]
         del state
-    else:
+    if not resume:
         run.mkdir(parents=True, exist_ok=False)
 
-    end = cfg["steps"] if stop_after is None else min(cfg["steps"], start + stop_after)
+    end = offset + cfg["steps"]
+    if stop_after is not None:
+        end = min(end, start + stop_after)
     tokens = cfg["batch_size"] * cfg["accumulation"] * model.context
     print(
         f"{device} | {sum(p.numel() for p in params):,} parameters | {tokens} tokens/update"
@@ -87,7 +118,7 @@ def train(
     since = time.monotonic()
     previous = start
     for step in range(start, end):
-        lr = learning_rate(step, cfg)
+        lr = learning_rate(step - offset, cfg)
         for group in optimizer.param_groups:
             group["lr"] = lr
         optimizer.zero_grad(set_to_none=True)
@@ -121,6 +152,8 @@ def train(
                 checkpoint,
                 {
                     "step": done,
+                    "schedule_start": offset,
+                    "parent_sha256": parent,
                     "config": config,
                     "files": fingerprints,
                     "model": model.state_dict(),

@@ -72,3 +72,37 @@ class TrainingTests(unittest.TestCase):
             f.write(bytes(4))
         with self.assertRaisesRegex(ValueError, "changed"):
             fit(self.cfg, self.data, split, "cpu", resume=True)
+
+    def test_extend_and_resume(self):
+        from copy import deepcopy
+
+        from genesis.corpus import digest
+
+        prepare(self.root, self.data, 4096)
+        src, full, split = (self.root / d for d in ("pilot", "long", "paused"))
+        path = src / "latest.pt"
+        cfg = deepcopy(self.cfg)
+        cfg["training"].update(steps=3, learning_rate=0.00025)
+        with redirect_stdout(StringIO()):
+            fit(self.cfg, self.data, src, "cpu")
+            original = digest(path)
+            fit(cfg, self.data, full, "cpu", extend_from=path)
+            fit(cfg, self.data, split, "cpu", extend_from=path, stop_after=1)
+            mid = torch.load(split / "latest.pt", weights_only=True)
+            self.assertEqual(mid["step"], 5)
+            self.assertEqual(mid["schedule_start"], 4)
+            self.assertEqual(mid["optimizer"]["param_groups"][0]["lr"], 0.00025)
+            self.assertEqual(mid["optimizer"]["state"][0]["step"].item(), 5)
+            fit(cfg, self.data, split, "cpu", resume=True)
+        self.assertEqual(digest(path), original)
+        a, b = (torch.load(d / "latest.pt", weights_only=True) for d in (full, split))
+        self.assertEqual(b["step"], 7)
+        self.assertEqual(b["parent_sha256"], original)
+        self.assertTrue(torch.equal(a["rng"], b["rng"]))
+        for key in a["model"]:
+            self.assertTrue(torch.equal(a["model"][key], b["model"][key]))
+        with self.assertRaises(FileExistsError):
+            fit(cfg, self.data, src, "cpu", extend_from=path)
+        cfg["model"]["layers"] += 1
+        with self.assertRaisesRegex(ValueError, "changed"):
+            fit(cfg, self.data, self.root / "other", "cpu", extend_from=path)

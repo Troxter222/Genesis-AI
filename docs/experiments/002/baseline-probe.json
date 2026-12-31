@@ -1,0 +1,177 @@
+{
+  "sha256": "bde9b94cb39ab1991e55c7856087a39aa52e31072d0274242dbd3102fdc48683",
+  "arithmetic": {
+    "pairs": 50,
+    "plus_correct": 9,
+    "minus_correct": 42,
+    "both_correct": 1
+  },
+  "greedy": {
+    "settings": {
+      "temperature": 0,
+      "top_k": 0,
+      "top_p": 1,
+      "repetition_penalty": 1,
+      "seed": 42
+    },
+    "mean_repeated_4grams": 0.5655737704918032,
+    "samples": [
+      {
+        "prompt": "The sum of two consecutive odd numbers is",
+        "continuation": " the same as the sum of the two sides.\n\nThe first is the same as the sum of the two sides of the two sides.\n\nThe sum of the two sides of the two sides is the same as the sum of the two sides.\n\nThe sum of the two sides of the two sides",
+        "tokens": 64,
+        "repeated_4grams": 0.6065573770491803
+      },
+      {
+        "prompt": "The area of a rectangle is",
+        "continuation": " a given line.\n\nThe sum of the triangle is a given line.\n\nThe sum of the triangle is the angle of the triangle.\n\nThe angle of the triangle is the angle of the triangle.\n\nThe angle of the triangle is the angle of the triangle.\n\nThe angle of the",
+        "tokens": 64,
+        "repeated_4grams": 0.6229508196721312
+      },
+      {
+        "prompt": "If the radius of a circle is doubled,",
+        "continuation": " the angle of the angle is equal to the angle of the triangle, and the angle of the angle is equal to the angle of the triangle.\n\nThe angle of the triangle is equal to the angle of the triangle, and the angle of the angle of the triangle is equal to the angle of the triangle.\n",
+        "tokens": 64,
+        "repeated_4grams": 0.5901639344262295
+      },
+      {
+        "prompt": "Two plus two equals",
+        "continuation": ", and the other, and the other, and the other, and the other, and the other, and the other, and the other, and the other, and the other, and the other, and the other, and the other, and the other, and the other, and the other, and the other",
+        "tokens": 64,
+        "repeated_4grams": 0.9344262295081968
+      },
+      {
+        "prompt": "The difference between a square and a rectangle is",
+        "continuation": " a given line.\n\nThe sum of a triangle is a given line.\n\nThe sum of a triangle is a triangle.\n\nThe angle of a triangle is a triangle.\n\nIf a triangle be a triangle, the angle of a triangle, the angle of a triangle is equal to the angle of",
+        "tokens": 64,
+        "repeated_4grams": 0.39344262295081966
+      },
+      {
+        "prompt": "If all the premises are true,",
+        "continuation": " the same is the same as the same as the same as the other.\n\nThe first is the same as the same as the same as the other, and the other, the same as the other.\n\nThe first is the same as the same as the same as the other.\n\nThe first is",
+        "tokens": 64,
+        "repeated_4grams": 0.6229508196721312
+      },
+      {
+        "prompt": "When a beam of light passes through glass,",
+        "continuation": " it is not a very smallest one.\n\nThe other is the same as the other, and the other is the same as the other.\n\nThe first is the same as the same as the other, and the other is the same as the same as the same as the other.\n\nThe first",
+        "tokens": 64,
+        "repeated_4grams": 0.4918032786885246
+      },
+      {
+        "prompt": "The motion of the earth around the sun",
+        "continuation": ".\n\nThe sun is the same as the sun, and the sun is the sun.\n\nThe sun is the sun, and the sun is the sun.\n\nThe sun is the sun, and the sun is the sun.\n\nThe sun is the sun, and the sun is the sun.",
+        "tokens": 64,
+        "repeated_4grams": 0.6885245901639344
+      },
+      {
+        "prompt": "The distance between the two stars",
+        "continuation": ", and the other, the same as the sun, is the same as the sun.\n\nThe sun is the same as the sun, and the sun is the sun, and the sun is the sun.\n\nThe sun is the sun, and the sun is the sun, and the sun is the sun",
+        "tokens": 64,
+        "repeated_4grams": 0.540983606557377
+      },
+      {
+        "prompt": "At the end of the road there was",
+        "continuation": " a little more than the other.\n\n“I am sure,” said the vicar, “and I am not a very good thing. I am not a very good thing. I am not a very good thing. I am not a very good thing. I am not a very good thing. I am not a",
+        "tokens": 64,
+        "repeated_4grams": 0.540983606557377
+      },
+      {
+        "prompt": "When I opened the letter,",
+        "continuation": " I was not a little more than I had been in the same way. I had been a little more than I had been in my own way. I had been a very good-hand-water, and I had been a little more than I had been in my own. I had been a very good",
+        "tokens": 64,
+        "repeated_4grams": 0.360655737704918
+      },
+      {
+        "prompt": "She looked across the river and",
+        "continuation": " the other.\n\n“I’m not a little,” said the Rat. “I’m not a little, but I’m not a little, but I’m not a little, but I’m not a little more. I’m a good-hand-hand-hand",
+        "tokens": 64,
+        "repeated_4grams": 0.39344262295081966
+      }
+    ]
+  },
+  "sampled": {
+    "settings": {
+      "temperature": 0.75,
+      "top_k": 40,
+      "top_p": 0.9,
+      "repetition_penalty": 1.1,
+      "seed": 42
+    },
+    "mean_repeated_4grams": 0.002732240437158473,
+    "samples": [
+      {
+        "prompt": "The sum of two consecutive odd numbers is",
+        "continuation": " the first $AB$th of $C$ and $AD'E$ is a third.\n\nIt is a particular point of $OBC$, $\\theta$ and $RDD$. But $OFDECD$ is $OAD$. In this case the triangle $",
+        "tokens": 64,
+        "repeated_4grams": 0.0
+      },
+      {
+        "prompt": "The area of a rectangle is",
+        "continuation": " a differentlygent, and it is, not, the sum of which is a line.\n\nIf, in the other, the angle is $B$ in the triangle $D$, then $C'$ is $A$, $\\cdots = 0\\phi'$; we have $C$",
+        "tokens": 64,
+        "repeated_4grams": 0.0
+      },
+      {
+        "prompt": "If the radius of a circle is doubled,",
+        "continuation": " the radius of the triangle, and, as a centre.\n\nIf, in the angle A, A C B, the sides are equal to the other angle, as the line D is to 5. Again, the point D A D, D D C is the angle AC, and that the",
+        "tokens": 64,
+        "repeated_4grams": 0.0
+      },
+      {
+        "prompt": "Two plus two equals",
+        "continuation": ", which would be the other.\n\nHer one of these four, then, will be called the other; and the two are equal to each other in the three of the three. Therefore it will be a pipe that is not the two?\n\nIf a third of the two right angles",
+        "tokens": 64,
+        "repeated_4grams": 0.0
+      },
+      {
+        "prompt": "The difference between a square and a rectangle is",
+        "continuation": " a plane. Thus, by the circle $AB$ is equal to two triangles, and the right angle $B$ is equal to $A$, $OE$ (P)$, $A$, $A'$ are $C$, $\\alpha$.\n\nThe triangle $D$, $OF$ of the",
+        "tokens": 64,
+        "repeated_4grams": 0.032786885245901676
+      },
+      {
+        "prompt": "If all the premises are true,",
+        "continuation": " the product of an angle, and the number $O$.\n\nSolarly the plane $P$, then, $BC$ is a line, $OD$ equal to the sum of $P$, and $EC$ and $D$ are parallel to the $\\mathbf{",
+        "tokens": 64,
+        "repeated_4grams": 0.0
+      },
+      {
+        "prompt": "When a beam of light passes through glass,",
+        "continuation": " it will be made up.\n\n16. We have no effect, and therefore the whole of the air which we have already seen, is the best known as in the same direction. When it is attaining a body to make the force of heat, it is a body in which it is a quantity",
+        "tokens": 64,
+        "repeated_4grams": 0.0
+      },
+      {
+        "prompt": "The motion of the earth around the sun",
+        "continuation": ". The stars of the moon are as large as many, and they not do, but the earth is very small that it is very well to be a hundred feet in their time. It is one thing in which the earth has been seen.\n\nThe second of the sun's surface is so much more that the",
+        "tokens": 64,
+        "repeated_4grams": 0.0
+      },
+      {
+        "prompt": "The distance between the two stars",
+        "continuation": ", the more and less the same way, but only when the earth, which is in a point of its axis; the planet is a very small line in its orbit.\n\nIt is, indeed, to be a number of time; and the sun and the moon will not have a little more than half an",
+        "tokens": 64,
+        "repeated_4grams": 0.0
+      },
+      {
+        "prompt": "At the end of the road there was",
+        "continuation": " a great way.\n\n“Don’t know,” he cried, “and I had not the time before you were.”\n\n“Ah!” said Anne, “but you did, though it was a very good-gratured boy. And there was no place to be a thing,",
+        "tokens": 64,
+        "repeated_4grams": 0.0
+      },
+      {
+        "prompt": "When I opened the letter,",
+        "continuation": " I have had gone to him, and he could not know that he could go away.\n\n“No; you will be the same thing,” said I; “when I have seen nothing more than in that way of the day—mo, for I am a very much on the other. If I",
+        "tokens": 64,
+        "repeated_4grams": 0.0
+      },
+      {
+        "prompt": "She looked across the river and",
+        "continuation": " the sunwrise of the road and pills, which I felt in the world.\n\nThe earth was a large and small, but there were no means of the air to the moon's eye; but the sun is the same, and then the sun will not have it so much as it is",
+        "tokens": 64,
+        "repeated_4grams": 0.0
+      }
+    ]
+  }
+}

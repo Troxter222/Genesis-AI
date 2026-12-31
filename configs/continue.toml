@@ -1,0 +1,27 @@
+[experiment]
+name = "genesis-pure-pilot"
+seed = 42
+random_init = true
+
+[corpus]
+directory = "dataset/approved"
+
+[model]
+vocab_size = 4096
+width = 256
+heads = 4
+layers = 11
+ffn = 704
+context = 512
+
+[training]
+steps = 1000
+batch_size = 4
+accumulation = 4
+learning_rate = 0.00025
+min_lr = 0.000025
+warmup = 0.01
+weight_decay = 0.1
+clip = 1.0
+eval_interval = 100
+eval_batches = 8

@@ -7,28 +7,25 @@ import torch
 
 from genesis.config import ROOT
 from genesis.corpus import digest
+from genesis.decoding import Sampling, continuation
 from genesis.model import Genesis
 from genesis.tokenizer import GenesisTokenizer
 
 
-@torch.inference_mode()
-def complete(checkpoint, tokenizer_path, prompt, max_tokens):
+def load_model(checkpoint, tokenizer_path):
     state = torch.load(checkpoint, map_location="cpu", weights_only=True)
     if digest(tokenizer_path) != state["files"]["tokenizer.json"]:
         raise ValueError("This tokenizer does not match the checkpoint.")
     tokenizer = GenesisTokenizer.load(tokenizer_path)
     model = Genesis(**state["config"]["model"])
     model.load_state_dict(state["model"])
-    model.eval()
-    ids = tokenizer.encode(prompt, bos=True)
-    for _ in range(max_tokens):
-        scores = model(torch.tensor([ids[-model.context :]]))[0, -1]
-        scores[:2] = -torch.inf
-        token = scores.argmax().item()
-        if token == tokenizer.eos_id:
-            break
-        ids.append(token)
-    return tokenizer.decode(ids)
+    return model.eval(), tokenizer
+
+
+def complete(checkpoint, tokenizer_path, prompt, max_tokens, sampling=None):
+    model, tokenizer = load_model(checkpoint, tokenizer_path)
+    tokens = continuation(model, tokenizer, prompt, max_tokens, sampling or Sampling())
+    return prompt + tokenizer.decode(tokens)
 
 
 if __name__ == "__main__":
@@ -41,5 +38,22 @@ if __name__ == "__main__":
         "--tokenizer", type=Path, default=ROOT / "tokenized/pilot/tokenizer.json"
     )
     parser.add_argument("--max-tokens", type=int, default=64)
+    parser.add_argument(
+        "--temperature", type=float, default=0, help="Zero keeps greedy decoding."
+    )
+    parser.add_argument("--top-k", type=int, default=0)
+    parser.add_argument("--top-p", type=float, default=1)
+    parser.add_argument("--repetition-penalty", type=float, default=1)
+    parser.add_argument("--seed", type=int, default=42)
     args = parser.parse_args()
-    print(complete(args.checkpoint, args.tokenizer, args.prompt, args.max_tokens))
+    try:
+        sampler = Sampling(
+            args.temperature, args.top_k, args.top_p, args.repetition_penalty, args.seed
+        )
+        print(
+            complete(
+                args.checkpoint, args.tokenizer, args.prompt, args.max_tokens, sampler
+            )
+        )
+    except (ValueError, OSError) as exc:
+        parser.error(str(exc))
